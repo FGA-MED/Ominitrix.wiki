@@ -1749,4 +1749,4 @@ Como muito do conteúdo destes artefatos está disseminado do decorrer do relat�
 
 > SOLINGEN, R. V.; BERGHOUT, E. The Goal/Question/Metric Method: a practical guide for quality improvement of software development.
 
-[Início](https://github.com/FGA-MED/Ominitrix/wiki/Relat%C3%B3rio-1/_edit#%C3%8Dndice)
+[Início](#%C3%8Dndice)
