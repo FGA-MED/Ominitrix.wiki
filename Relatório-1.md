@@ -1718,6 +1718,8 @@ Como muito do conteúdo destes artefatos está disseminado do decorrer do relat�
 <p align = "justify">Dessa forma, além de corroborar para o sucesso do projeto atual e futuros, espera-se esclarecer e enfatizar a importância e a utilidade da realização da Medição e Análise em projetos de software, influenciando essa cultura dentro dos demais projetos produzidos por essa equipe de desenvolvimento.</p>
 
 ## 4. REFERÊNCIAS BIBLIOGRÁFICAS
+> BASILI, V. R. Goal Question Metric Paradigm. Encyclopedia of Software Engineering. 1994.
+
 > BASILI, V. R.; WEISS, D. M. A Methodology for Collecting Valid Software Engineering Data. IEEE Transactions on Software Engineering, Los Alamitos, v. SE-10, November 1984
 
 > BASS, L. et al. Constructing Superior Software. Software Quality Institute Series. Macmillan Technical Publishing, 1999.
@@ -1726,11 +1728,28 @@ Como muito do conteúdo destes artefatos está disseminado do decorrer do relat�
 
 > FLORAC, W.A.; CARLETON, A. D. Measuring the Software Process. Addison-Wesley, 1999.
 
+> FNDE. Programa Nacional de Alimentação Escolar. Disponível em: http://www.fnde.gov.br/programas/pnae.
+
 > GOLD, B., “Technology Productivity and Economic Analysis”, Case Werstern Reserve University, Ohio, 1973.
+
+> GUSTAFSSON, J. Model of Agile Software Measurement: A Case Study. 2011.
+Dissertação. University of Gothenburg, 2011.
+
+> HEITLAGER, Ilja. KUIPERS, Tobias. VISSER, Joost. A Practical Model for Measuring Maintainability
 
 >ISO/IEC. ISO/IEC 15939:2007 - Software Engineering – Software Measurement Process. International Organization for Standardization and the International Electrotechnical Commission. Geneva. 2007.
 
+> KNIBERG, H.; SKARIN, M. Kanban e Scrum - Obtendo o melhor de ambos. InfoQ Brasil, 2009.
+
 > MCGARRY, J. ET AL. Pratical Software Measurement: Objetive Information for Decision Makers. AssionWesley, 2002.
+
+> MISHRA, D.; BALCIOGLU, E.; MISHRA, A. Measuring Project and Quality aspects in
+Agile Software Development. TTEM-Technics Technologies Education Management, v.
+7, n. 1, 2012.
+
+> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+
+> RAMOS, C. Plano de Ensino. 2017.
 
 > ROCHA, A. R. C. D; SOUZA, G. D. S.; BARCELLOS, M. O. Medição de Software e Controle Estatístico de Processos. MCT. 2012.
 
@@ -1741,23 +1760,17 @@ Como muito do conteúdo destes artefatos está disseminado do decorrer do relat�
 > HEITLAGER, Ilja. KUIPERS, Tobias. VISSER, Joost. A Practical Model for Measuring Maintainability
 
 > RAMOS, C. Plano de Ensino. 2017.
+ROCHA, A. R. C. D; SOUZA, G. D. S.; BARCELLOS, M. O. Medição de Software e Controle Estatístico de Processos. MCT. 2012.
 
-> BASILI, V. R. Goal Question Metric Paradigm. Encyclopedia of Software Engineering. 1994.
-
-> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
-
-> FNDE. Programa Nacional de Alimentação Escolar. Disponível em: http://www.fnde.gov.br/programas/pnae.
-
-> TCU. Tribunal de Contas da União. Disponível em: http://portal.tcu.gov.br/tcu/paginas/planejamento/2021/index.html
+> SOFTEX, MPS.BR – Melhoria de Processo do Software Brasileiro. Guia de Implementação  -Parte 2, 2011.
 
 > SCHWABER, K.; SUTHERLAND, J. O guia Scrum. Scrum.org, 2013.
 
-> MISHRA, D.; BALCIOGLU, E.; MISHRA, A. Measuring Project and Quality aspects in Agile Software Development. TTEM-Technics Technologies Education Management, v. 7, n. 1, 2012.
+> SOLINGEN, R. V.; BERGHOUT, E. The Goal/Question/Metric Method: a practical guide for quality improvement of software development, 1999.
 
-> GUSTAFSSON, J. Model of Agile Software Measurement: A Case Study. 2011. Dissertação. University of Gothenburg, 2011.
+> TCU. Tribunal de Contas da União. Disponível em: http://portal.tcu.gov.br/tcu/paginas/planejamento/2021/index.html
 
-> KNIBERG, H.; SKARIN, M. Kanban e Scrum - obtendo o melhor de ambos. InfoQ Brasil, 2009.
+> TOMAYKO, James. HAZZAN, Orit. Human Aspects of Software Engineering.2004.
 
-> SOLINGEN, R. V.; BERGHOUT, E. The Goal/Question/Metric Method: a practical guide for quality improvement of software development.
 
-[Início](#%C3%8Dndice)
+#### [Retornar ao Início do Documento](#%C3%8Dndice)
