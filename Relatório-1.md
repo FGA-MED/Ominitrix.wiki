@@ -10,6 +10,34 @@
 
     * [1. 1. 1. 2. Gestão de Projetos e Portfólios de Software](#1-1-1-2-gest%C3%A3o-de-projetos-e-portf%C3%B3lios-de-software)  
 
+    * [1. 1. 1. 3. Formulação do problema](#1-1-1-3-formula%C3%A7%C3%A3o-do-problema)  
+
+    * [1. 1. 1. 4. Objetivos do Projeto](#1-1-1-4-objetivos-do-projeto)  
+
+    * [1. 1. 1. 5. Objetivos da Organização](#1-1-1-5-objetivos-da-organiza%C3%A7%C3%A3o)  
+
+    * [1. 1. 1. 6. Justificativas](#1-1-1-6-justificativas)  
+
+* [1. 2. Objetivos estratégicos da organização](#1-2-objetivos-estrat%C3%A9gicos-da-organiza%C3%A7%C3%A3o)  
+
+* [1. 3. Fundamentação Teórica](#1-3-fundamenta%C3%A7%C3%A3o-te%C3%B3rica)  
+
+* [1. 4. Processo](#1-4-processo)  
+
+  * [1. 4. 1. Processo de Medição Teórico](#1-4-1-processo-de-medi%C3%A7%C3%A3o-te%C3%B3rico)  
+
+  * [1. 4. 2. GQM](#1-4-2-gqm)  
+
+  * [1. 4. 3. MPS-Br](#1-4-3-mps-br)  
+
+  * [1. 4. 4. Modelo de Processo](#1-4-4-modelo-de-processo)  
+
+    * [1. 4. 4. 1. Processo Principal](#1-4-4-1-processo-principal)
+
+    * [1. 4. 4. 2. Fase de Planejamento](#1-4-4-2-fase-de-planejamento)  
+
+      * [1. 4. 4. 2. 1. Atividades](#1-4-4-2-1-atividades)  
+
 -----
 
 ## 1. PROJETO DE MEDIÇÃO
@@ -67,6 +95,11 @@
 <p align = "justify">Contudo, apesar dos benefícios que esse tipo de contexto traz para o graduando, os riscos do projeto - advindos da grande proporção deste, somado ao curto tempo da disciplina e a inexperiência dos integrantes da equipe -, aumentam consideravelmente, merecendo um cuidado especial para que não saiam do controle e o projeto acabe produzindo um efeito contrário ao esperado, decepcionando os clientes e desmotivando a equipe a continuar o curso.
 
 <p align = "justify">Para manter esses riscos sob controle, deve-se coletar dados constantes para que o monitoramento a respeito do andamento do projeto seja eficiente, refletindo em um controle igualmente bem aplicado, mitigando, assim, os riscos mais críticos - inexperiência com a linguagem, prazos apertados, inexperiência com planejamentos e execução de grandes aplicações e boas práticas para possibilitar a continuidade do software - e garantindo uma boa execução do projeto.
+
+Logo, tem-se as seguintes questões para desenvolver durante este processo de medição:
+* O código produzido está manutenível e bem documentado?
+* Qual a evolução de cada membro em relação às novas tecnologias utilizadas?
+* Quanto cada membro contribui para o projeto?
 
 ### 1. 2. Objetivos estratégicos da organização
 
