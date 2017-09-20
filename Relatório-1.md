@@ -147,11 +147,11 @@ Os objetivos estratégicos do Tribunal de Contas da união são (TCU):
 
 ##### 1. 4. 4. 1. Processo principal
 
-[Imagem]
+![Processo principal](https://raw.githubusercontent.com/wiki/FGA-MED/Ominitrix/Imagens/Processo%20GQMPreview.png)
 
 ##### 1. 4. 4. 2. Fase de planejamento
 
-[Imagem]
+![Planejamento](https://raw.githubusercontent.com/wiki/FGA-MED/Ominitrix/Imagens/planejamento.png)
 
 ###### 1. 4. 4. 2. 1. Atividades
 
@@ -163,7 +163,7 @@ Os objetivos estratégicos do Tribunal de Contas da união são (TCU):
 
 ##### 1. 4. 4. 3. Fase de definição
 
-[IMAGEM]
+![Definição](https://raw.githubusercontent.com/wiki/FGA-MED/Ominitrix/Imagens/definicao.png)
 
 ###### 1. 4. 4. 3. 1. Atividades
 
@@ -181,7 +181,7 @@ Os objetivos estratégicos do Tribunal de Contas da união são (TCU):
 
 ##### 1. 4. 4. 4. Fase de coleta de dados
 
-[IMAGEM]
+![Coleta de Dados](https://raw.githubusercontent.com/wiki/FGA-MED/Ominitrix/Imagens/coleta.png)
 
 ###### 1. 4. 4. 4. 1. Atividades
 
@@ -193,7 +193,7 @@ Os objetivos estratégicos do Tribunal de Contas da união são (TCU):
 
 ##### 1. 4. 4. 5. Fase de interpretação
 
-[IMAGEM]
+![Interpretação](https://raw.githubusercontent.com/wiki/FGA-MED/Ominitrix/Imagens/interpretacao.png)
 
 ###### 1. 4. 4. 5. 1. Atividades
 
@@ -1683,7 +1683,7 @@ Como muito do conteúdo destes artefatos está disseminado do decorrer do relat�
 
 <p align = "justify">O cronograma abaixo representa os prazos das atividades necessárias para a realização e documentação do processo de medição, de acordo com as datas que abrangem toda a release 2, dividida em sprints, do projeto do Grupo 3 da disciplina de Gestão de Projetos e Portfólios de Software. Assim como a definição dos responsáveis por cada atividade. Certos papéis e prazos de entrega definidos para as atividades podem estar sujeitos a alterações durante a execução, devido a fatores externos como mudanças organizacionais e surgimento de impedimentos no projeto.
 
-[IMAGEM]
+![Cronograma](https://raw.githubusercontent.com/wiki/FGA-MED/Ominitrix/Imagens/Cronograma.png)
 
 ## 3. RESULTADOS ESPERADOS
 
