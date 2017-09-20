@@ -1,5 +1,3 @@
------
-
 ## Índice
 
 [1. Projeto de Medição](#1-projeto-de-medi%C3%87%C3%83o)
@@ -1702,6 +1700,11 @@ Como muito do conteúdo destes artefatos está disseminado do decorrer do relat�
 ![Cronograma](https://raw.githubusercontent.com/wiki/FGA-MED/Ominitrix/Imagens/Cronograma.png)
 
 ## 3. RESULTADOS ESPERADOS
+<p align = "justify">Espera-se que com os resultados da aplicação do plano relatado neste documento, os quais visam medir e analisar aspectos do produto desenvolvido e do processo de desenvolvimento deste, o grupo de Medição e Análise seja capaz de propor melhorias para ambos os objetos principais de medição, levantando uma reflexão a respeito da qualidade atual e futura do que se está sendo desenvolvido.</p>
+
+<p align = "justify">Tal reflexão a respeito da análise dos dados coletados traria conclusões que capazes de auxiliar na tomada de decisões tanto a nível estratégico, quanto a nível operacional, ajudando a equipe a evoluir o próprio processo de produção, além de tornar o produto gerado mais manutenível e qualificado para entrar em ambiente efetivo de produção.</p>
+
+<p align = "justify">Dessa forma, além de corroborar para o sucesso do projeto atual e futuros, espera-se esclarecer e enfatizar a importância e a utilidade da realização da Medição e Análise em projetos de software, influenciando essa cultura dentro dos demais projetos produzidos por essa equipe de desenvolvimento.</p>
 
 ## 4. REFERÊNCIAS BIBLIOGRÁFICAS
 > BASILI, V. R.; WEISS, D. M. A Methodology for Collecting Valid Software Engineering Data. IEEE Transactions on Software Engineering, Los Alamitos, v. SE-10, November 1984
@@ -1746,4 +1749,4 @@ Como muito do conteúdo destes artefatos está disseminado do decorrer do relat�
 
 > SOLINGEN, R. V.; BERGHOUT, E. The Goal/Question/Metric Method: a practical guide for quality improvement of software development.
 
-[Início](#1-projeto-de-medi%C3%87%C3%83o)
+[Início](https://github.com/FGA-MED/Ominitrix/wiki/Relat%C3%B3rio-1/_edit#%C3%8Dndice)
