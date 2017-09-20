@@ -1,60 +1,60 @@
-### 1. PROJETO DE MEDIÇÃO
+## 1. PROJETO DE MEDIÇÃO
 
-#### 1. 1. Introdução
+### 1. 1. Introdução
 
-##### 1. 1. 1. Contexto e Objetivos
+#### 1. 1. 1. Contexto e Objetivos
 
-###### 1. 1. 1. 1. Medição e Análise
+##### 1. 1. 1. 1. Medição e Análise
 
-A disciplina de Medição e Análise, ministrada na Universidade de Brasília - Campus Gama, tem como objetivo capacitar os estudantes em técnicas, procedimentos e conceitos para que seja possível implementar um programa de medições de software (RAMOS. 2017).
+<p align = "justify">A disciplina de Medição e Análise, ministrada na Universidade de Brasília - Campus Gama, tem como objetivo capacitar os estudantes em técnicas, procedimentos e conceitos para que seja possível implementar um programa de medições de software <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(RAMOS. 2017)</a>.
 
-Medição é o processo pelo qual são atribuídos números ou símbolos para descrever atributos de entidades do mundo real. No contexto de engenharia de software, a medição tem como objetivo avaliar o andamento de um projeto e verificar o seu progresso em relação a prazos, custos requisitos, e qualidade (FENTON; BIEMAN. 2014).
+<p align = "justify">Medição é o processo pelo qual são atribuídos números ou símbolos para descrever atributos de entidades do mundo real. No contexto de engenharia de software, a medição tem como objetivo avaliar o andamento de um projeto e verificar o seu progresso em relação a prazos, custos requisitos, e qualidade <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(FENTON; BIEMAN. 2014)</a>.
 
-O processo de medição também pode ser utilizado para que o projeto possa ser controlado e melhorado. Com as medições, cada aspecto do projeto se torna mais visível, de maneira que quando os artefatos gerados são comparados com linhas de base bem definidas é possível notar quais são os pontos do projeto que precisam de atenção e melhoria (FENTON; BIEMAN. 2014).
+<p align = "justify">O processo de medição também pode ser utilizado para que o projeto possa ser controlado e melhorado. Com as medições, cada aspecto do projeto se torna mais visível, de maneira que quando os artefatos gerados são comparados com linhas de base bem definidas é possível notar quais são os pontos do projeto que precisam de atenção e melhoria <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(FENTON; BIEMAN. 2014)</a>.
 
-O objetivo deste documento é descrever os artefatos, processos e técnicas que serão utilizadas para realizar a medição do projeto do Grupo 3 da disciplina de Gestão de Projetos e Portfólios de Software, ministrada também na Universidade de Brasília.
+<p align = "justify">O objetivo deste documento é descrever os artefatos, processos e técnicas que serão utilizadas para realizar a medição do projeto do Grupo 3 da disciplina de Gestão de Projetos e Portfólios de Software, ministrada também na Universidade de Brasília.
 
-###### 1. 1. 1. 2. Gestão de Projetos e Portfólios de Software
+##### 1. 1. 1. 2. Gestão de Projetos e Portfólios de Software
 
-O objetivo da disciplina de Gestão de Projetos e Portfólios de Software é capacitar alunos nas técnicas, conhecimentos e habilidades relacionadas ao gerenciamento de um projeto. Essas técnicas incluem métodos de planejamento, monitoramento e controle, que tem como função otimizar o uso dos recursos disponíveis para o projeto.
+<p align = "justify">O objetivo da disciplina de Gestão de Projetos e Portfólios de Software é capacitar alunos nas técnicas, conhecimentos e habilidades relacionadas ao gerenciamento de um projeto. Essas técnicas incluem métodos de planejamento, monitoramento e controle, que tem como função otimizar o uso dos recursos disponíveis para o projeto.
 
-Um projeto é considerado um esforço empreendido para criar um produto (PMBOK. 2013). Um projeto possui início e término bem definidos, de maneira que um projeto termina quando seus objetivos foram alcançados (de maneira satisfatória, ou não).
+<p align = "justify">Um projeto é considerado um esforço empreendido para criar um produto <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(PMBOK. 2013)</a>. Um projeto possui início e término bem definidos, de maneira que um projeto termina quando seus objetivos foram alcançados (de maneira satisfatória, ou não).
 
-O gerenciamento de um projeto se dá pela aplicação de vários processos. Normalmente, esses processos são relacionados às atividades de identificação de requisitos, manutenção da comunicação das partes interessadas, controle do escopo, do orçamento, dos riscos, entre outras áreas.(PMBOK. 2013)
+<p align = "justify">O gerenciamento de um projeto se dá pela aplicação de vários processos. Normalmente, esses processos são relacionados às atividades de identificação de requisitos, manutenção da comunicação das partes interessadas, controle do escopo, do orçamento, dos riscos, entre outras áreas <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(PMBOK. 2013)</a>.
 
-A metodologia da disciplina de Gestão de Projetos e Portfólios de Software inclui a produção de um software utilizando diferentes metodologias. O objetivo deste projeto de medição é analisar os artefatos destas metodologias e avaliar a qualidade do projeto, dos processos usados e do produto desenvolvido pelo Grupo 3 da disciplina, que busca desenvolver um software para o Tribunal de Contas da União, que auxiliará no Programa Nacional de Alimentação Escolar.
+<p align = "justify">A metodologia da disciplina de Gestão de Projetos e Portfólios de Software inclui a produção de um software utilizando diferentes metodologias. O objetivo deste projeto de medição é analisar os artefatos destas metodologias e avaliar a qualidade do projeto, dos processos usados e do produto desenvolvido pelo Grupo 3 da disciplina, que busca desenvolver um software para o Tribunal de Contas da União, que auxiliará no Programa Nacional de Alimentação Escolar.
 
-###### 1. 1. 1. 3. Formulação do problema
+##### 1. 1. 1. 3. Formulação do problema
 
-Como citado anteriormente, o grupo alvo da medição deste projeto tem como desafio desenvolver um software para auxiliar na execução do Programa Nacional de Alimentação Escolar, o PNAE. Este programa tem como objetivo prover alimentação nas escolas e educação alimentar para todos os estudantes da rede pública. Para adquirir alimentos e realizar atividades de educação alimentar, as escolas municipais recebem recursos do governo federal (FNDE).
+<p align = "justify">Como citado anteriormente, o grupo alvo da medição deste projeto tem como desafio desenvolver um software para auxiliar na execução do Programa Nacional de Alimentação Escolar, o PNAE. Este programa tem como objetivo prover alimentação nas escolas e educação alimentar para todos os estudantes da rede pública. Para adquirir alimentos e realizar atividades de educação alimentar, as escolas municipais recebem recursos do governo federal <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(FNDE)</a>.
 
-As escolas e suas atividades são fiscalizadas pelos conselheiros, participantes do Conselho de Alimentação Escolar de cada município. Esses conselhos são formados por civis, como pais de alunos ou funcionários, que tem como função fiscalizar a qualidade dos alimentos, acompanhar os processos de licitação, avaliar as condições higiênico sanitárias das escolas, entre outros fatores (FNDE). 
+<p align = "justify">As escolas e suas atividades são fiscalizadas pelos conselheiros, participantes do Conselho de Alimentação Escolar de cada município. Esses conselhos são formados por civis, como pais de alunos ou funcionários, que tem como função fiscalizar a qualidade dos alimentos, acompanhar os processos de licitação, avaliar as condições higiênico sanitárias das escolas, entre outros fatores <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(FNDE)</a>. 
 
-A tarefa proposta ao Grupo 3 da disciplina de Gestão de Portfólios e Projetos de  Software é desenvolver um aplicativo para dispositivos mobile que possibilite aos conselheiros a realizarem as suas atividades diárias com uma maior velocidade e praticidade. Essas atividades incluem, por exemplo a visita à escola, que é realizada com a utilização de <i>checklists</i> que guiam o conselheiro no processo de verificação das condições e da qualidade dos alimentos (FNDE).
+<p align = "justify">A tarefa proposta ao Grupo 3 da disciplina de Gestão de Portfólios e Projetos de  Software é desenvolver um aplicativo para dispositivos mobile que possibilite aos conselheiros a realizarem as suas atividades diárias com uma maior velocidade e praticidade. Essas atividades incluem, por exemplo a visita à escola, que é realizada com a utilização de <i>checklists</i> que guiam o conselheiro no processo de verificação das condições e da qualidade dos alimentos <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(FNDE)</a>.
 
-###### 1. 1. 1. 4. Objetivos do Projeto
+##### 1. 1. 1. 4. Objetivos do Projeto
 
 - Fornecer uma aplicação mobile, que auxilie o conselheiro nas tarefas diárias de fiscalização das escolas
    - As tarefas devem ser realizadas de forma mais ágil e intuitiva do que como é efetuada atualmente.
 
-###### 1. 1. 1. 5. Objetivos da Organização
+##### 1. 1. 1. 5. Objetivos da Organização
 
 - Fornecer ferramentas para que a fiscalização do PNAE seja mais fácil e efetiva.
 - Obter dados com a utilização do aplicativo de maneira a encontrar possíveis irregularidades na distribuição de recursos.
 - Obter denúncias relacionadas a qualidade dos alimentos e às condições higiênico sanitárias das escolas.
 - Obter dados com a utilização do aplicativo de maneira a medir a eficácia do PNAE.
 
-###### 1. 1. 1. 6. Justificativas
+##### 1. 1. 1. 6. Justificativas
 
-A disciplina de Gestão de Projetos e Portfólios de Software (GPP) permite que os alunos tenham contato com um cliente real, de modo a encarar logicamente um problema real vivenciado por ele.
+<p align = "justify">A disciplina de Gestão de Projetos e Portfólios de Software (GPP) permite que os alunos tenham contato com um cliente real, de modo a encarar logicamente um problema real vivenciado por ele.
 
-Esse tipo de experiência é uma grande oportunidade de aprendizado e crescimento profissional para os estudantes da disciplina, rompendo as barreiras da academia e criando laços que podem ser de grande valia na carreira de um futuro engenheiro de Software.
+<p align = "justify">Esse tipo de experiência é uma grande oportunidade de aprendizado e crescimento profissional para os estudantes da disciplina, rompendo as barreiras da academia e criando laços que podem ser de grande valia na carreira de um futuro engenheiro de Software.
 
-Contudo, apesar dos benefícios que esse tipo de contexto traz para o graduando, os riscos do projeto - advindos da grande proporção deste, somado ao curto tempo da disciplina e a inexperiência dos integrantes da equipe -, aumentam consideravelmente, merecendo um cuidado especial para que não saiam do controle e o projeto acabe produzindo um efeito contrário ao esperado, decepcionando os clientes e desmotivando a equipe a continuar o curso.
+<p align = "justify">Contudo, apesar dos benefícios que esse tipo de contexto traz para o graduando, os riscos do projeto - advindos da grande proporção deste, somado ao curto tempo da disciplina e a inexperiência dos integrantes da equipe -, aumentam consideravelmente, merecendo um cuidado especial para que não saiam do controle e o projeto acabe produzindo um efeito contrário ao esperado, decepcionando os clientes e desmotivando a equipe a continuar o curso.
 
-Para manter esses riscos sob controle, deve-se coletar dados constantes para que o monitoramento a respeito do andamento do projeto seja eficiente, refletindo em um controle igualmente bem aplicado, mitigando, assim, os riscos mais críticos - inexperiência com a linguagem, prazos apertados, inexperiência com planejamentos e execução de grandes aplicações e boas práticas para possibilitar a continuidade do software - e garantindo uma boa execução do projeto.
+<p align = "justify">Para manter esses riscos sob controle, deve-se coletar dados constantes para que o monitoramento a respeito do andamento do projeto seja eficiente, refletindo em um controle igualmente bem aplicado, mitigando, assim, os riscos mais críticos - inexperiência com a linguagem, prazos apertados, inexperiência com planejamentos e execução de grandes aplicações e boas práticas para possibilitar a continuidade do software - e garantindo uma boa execução do projeto.
 
-#### 1. 2. Objetivos estratégicos da organização
+### 1. 2. Objetivos estratégicos da organização
 
 Os objetivos estratégicos do Tribunal de Contas da união são (TCU):
 
@@ -69,69 +69,69 @@ Os objetivos estratégicos do Tribunal de Contas da união são (TCU):
 - Desenvolver capacidade organizacional ampla para trabalhar com recursos tecnológicos;
 - Aprimorar o uso da TI como instrumento de inovação para o controle;
 
-#### 1. 3. Fundamentação Teórica
+### 1. 3. Fundamentação Teórica
 
-Uma forma de se avaliar quantitativamente um software é através da medição de software, a qual abrange alguns aspectos de seus processos e produtos, que consentem em um melhor esclarecimento, auxiliando dessa forma no planejamento, controle e melhoria do que se produz e de como é produzido (BASS; BELADY; et al.. 1999). A medida é o elemento básico da medição, pois as medidas fornecem informações sobre os objetos (processos, produtos e projetos) e eventos (por exemplo, as fases de um projeto), tornando-os compreensíveis e controláveis (FENTON; PFLEEGER. 1997).
+<p align = "justify">Uma forma de se avaliar quantitativamente um software é através da medição de software, a qual abrange alguns aspectos de seus processos e produtos, que consentem em um melhor esclarecimento, auxiliando dessa forma no planejamento, controle e melhoria do que se produz e de como é produzido <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(BASS; BELADY; et al.. 1999)</a>. A medida é o elemento básico da medição, pois as medidas fornecem informações sobre os objetos (processos, produtos e projetos) e eventos (por exemplo, as fases de um projeto), tornando-os compreensíveis e controláveis <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(FENTON; PFLEEGER. 1997)</a>.
 
-Diante disso, Florac e Carleton (1999), identificaram três objetivos para a medição de processos de software, sendo eles: (i) coletar dados para medir o desempenho do processo; (ii) analisar o desempenho e; (ii) armazenar e utilizar os dados para interpretar os resultados de observações e análises, predizer custos e desempenhos futuros, fornecer baselines e benchmarks, identificar tendências e avaliar a estabilidade e capacidade do processo.
+<p align = "justify">Diante disso, <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">Florac e Carleton (1999)</a>, identificaram três objetivos para a medição de processos de software, sendo eles: (i) coletar dados para medir o desempenho do processo; (ii) analisar o desempenho e; (ii) armazenar e utilizar os dados para interpretar os resultados de observações e análises, predizer custos e desempenhos futuros, fornecer baselines e benchmarks, identificar tendências e avaliar a estabilidade e capacidade do processo.
 
-O processo de medição pode ser definido como um conjunto de atividades que orientam a realização de uma medição eficiente dentro de uma organização. Um processo eficiente é fator crítico de sucesso para o programa de medição, pois é ele quem direciona as atividades que serão realizadas para que, com os resultados da análise dos dados coletados, seja possível a identificação de tendências e antecipação dos problemas (ROCHA; SOUZA; BARCELLOS. 2012).
+<p align = "justify">O processo de medição pode ser definido como um conjunto de atividades que orientam a realização de uma medição eficiente dentro de uma organização. Um processo eficiente é fator crítico de sucesso para o programa de medição, pois é ele quem direciona as atividades que serão realizadas para que, com os resultados da análise dos dados coletados, seja possível a identificação de tendências e antecipação dos problemas <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(ROCHA; SOUZA; BARCELLOS. 2012)</a>.
 
-Para que haja um bom programa de medição, este precisa ser planejado, para isso há dois métodos importantes para o apoio e planejamento de medições: GQM (Goal Question Metric) e PSM (Practical Software Measurement).
+<p align = "justify">Para que haja um bom programa de medição, este precisa ser planejado, para isso há dois métodos importantes para o apoio e planejamento de medições: GQM (Goal Question Metric) e PSM (Practical Software Measurement).
 
-O GQM é um método bastante utilizado para a definição de medidas devido à sua simplicidade de uso e à estrutura top down (de cima para baixo) que possibilita a identificação das medidas a partir de questões associadas aos objetivos de medição. O resultado final do GQM é uma estrutura com três níveis hierárquicos: (i) nível conceitual (Objetivo), (ii) nível operacional (Questão) e (iii) nível quantitativo (Medida). As medidas são definidas de forma que sejam adequadas para responder às questões. A análise das medidas permite verificar o grau de alcance dos objetivos. Segundo Rocha, Souza e Barcellos (2012), após a definição dos objetivos, questões e medidas, passa-se a produzir um Plano de Medição e Análise, que deve conter: definição das medidas; possíveis valores para as medidas; processamento para coleta das medidas, que podem ser manuais ou automatizadas; responsabilidade de coleta das medidas; definição do momento em que a coleta deve ser realizada; procedimentos para a análise das medidas e; forma de apresentação dos dados para os envolvidos.
+<p align = "justify">O GQM é um método bastante utilizado para a definição de medidas devido à sua simplicidade de uso e à estrutura top down (de cima para baixo) que possibilita a identificação das medidas a partir de questões associadas aos objetivos de medição. O resultado final do GQM é uma estrutura com três níveis hierárquicos: (i) nível conceitual (Objetivo), (ii) nível operacional (Questão) e (iii) nível quantitativo (Medida). As medidas são definidas de forma que sejam adequadas para responder às questões. A análise das medidas permite verificar o grau de alcance dos objetivos. Segundo Rocha, Souza e Barcellos (2012), após a definição dos objetivos, questões e medidas, passa-se a produzir um Plano de Medição e Análise, que deve conter: definição das medidas; possíveis valores para as medidas; processamento para coleta das medidas, que podem ser manuais ou automatizadas; responsabilidade de coleta das medidas; definição do momento em que a coleta deve ser realizada; procedimentos para a análise das medidas e; forma de apresentação dos dados para os envolvidos.
 
-O PSM define um modelo de informação para medição com uma terminologia padrão e o relacionamento entre os conceitos de medição, associando as informações necessárias para atingir os objetivos técnicos e de negócio aos atributos a serem medidos. Para McGarry et al. (2002), PSM é uma abordagem para a medição de software orientada às necessidades de informação organizacionais aderente à ISO/IEC 15939 e possui dois componentes: um Modelo de Informação de Medição e um Processo de Medição. O Modelo de Informação de Medição, assim como na ISO/IEC 15939, tem como objetivo estabelecer a ligação entre as medidas definidas e as necessidades de informações identificadas. O plano de medição é o resultado formal que agrupa conceitos mensuráveis, mecanismos de coleta e organização dos dados (ROCHA; SOUZA; BARCELLOS. 2012).
+<p align = "justify">O PSM define um modelo de informação para medição com uma terminologia padrão e o relacionamento entre os conceitos de medição, associando as informações necessárias para atingir os objetivos técnicos e de negócio aos atributos a serem medidos. Para <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">McGarry et al. (2002)</a>, PSM é uma abordagem para a medição de software orientada às necessidades de informação organizacionais aderente à ISO/IEC 15939 e possui dois componentes: um Modelo de Informação de Medição e um Processo de Medição. O Modelo de Informação de Medição, assim como na ISO/IEC 15939, tem como objetivo estabelecer a ligação entre as medidas definidas e as necessidades de informações identificadas. O plano de medição é o resultado formal que agrupa conceitos mensuráveis, mecanismos de coleta e organização dos dados <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(ROCHA; SOUZA; BARCELLOS. 2012)</a>.
 
-#### 1. 4. Processo
+### 1. 4. Processo
 
-##### 1. 4. 1. Processo de Medição Teórico
+#### 1. 4. 1. Processo de Medição Teórico
 
-O padrão internacional ISO/IEC 15939, propõe um processo de medição que se orienta a partir das necessidades de informações de uma organização. Para cada necessidade de informação, o processo cria um produto de informação, cuja finalidade está em atender de forma satisfatória as necessidades encontradas. Para isso, o processo utiliza um Modelo de Informação de Medição, que estabelece o vínculo entre as medidas definidas e as necessidades de informações nelas encontradas (ROCHA; SOUZA; BARCELLOS. 2012).
+<p align = "justify">O padrão internacional ISO/IEC 15939, propõe um processo de medição que se orienta a partir das necessidades de informações de uma organização. Para cada necessidade de informação, o processo cria um produto de informação, cuja finalidade está em atender de forma satisfatória as necessidades encontradas. Para isso, o processo utiliza um Modelo de Informação de Medição, que estabelece o vínculo entre as medidas definidas e as necessidades de informações nelas encontradas <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(ROCHA; SOUZA; BARCELLOS. 2012)</a>.
 
-O processo é descrito através de um modelo que define as atividades do processo de medição que são necessárias, como as medidas e os resultados da análise devem ser aplicados e como determinar se os resultados da análise são válidos. O processo de medição é flexível e adaptável às necessidades de diferentes usuários (ISO/IEC. 2007).
+<p align = "justify">O processo é descrito através de um modelo que define as atividades do processo de medição que são necessárias, como as medidas e os resultados da análise devem ser aplicados e como determinar se os resultados da análise são válidos. O processo de medição é flexível e adaptável às necessidades de diferentes usuários <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(ISO/IEC. 2007)</a>.
 
-O ISO/IEC 15939 identifica um processo que suporta a definição de um conjunto adequado de medidas que atendem às necessidades específicas de informações. Existem quatro pilares para processo de Medição que possuem o objetivo de auxiliar no gerenciamento dos projetos e também na melhoria contínua da Medição, são elas: Estabelecer e Sustentar o Compromisso com a Medição; Planejar o Projeto de Medição; Executar o Processo e Avaliar a Medição.
+<p align = "justify">O ISO/IEC 15939 identifica um processo que suporta a definição de um conjunto adequado de medidas que atendem às necessidades específicas de informações. Existem quatro pilares para processo de Medição que possuem o objetivo de auxiliar no gerenciamento dos projetos e também na melhoria contínua da Medição, são elas: Estabelecer e Sustentar o Compromisso com a Medição; Planejar o Projeto de Medição; Executar o Processo e Avaliar a Medição.
 
-A atividade de Estabelecer e Sustentar o Compromisso com a Medição, engloba um conjunto de práticas conexas com a identificação de unidades organizacionais a serem apoiadas pela medição, a identificação e comunicação dos envolvidos no processo, e a identificação e disponibilização de recursos para a realização das demais atividades do processo de medição.
+<p align = "justify">A atividade de Estabelecer e Sustentar o Compromisso com a Medição, engloba um conjunto de práticas conexas com a identificação de unidades organizacionais a serem apoiadas pela medição, a identificação e comunicação dos envolvidos no processo, e a identificação e disponibilização de recursos para a realização das demais atividades do processo de medição.
 
-O planejamento do projeto de Medição se orienta através das necessidades de informação da organização, que por sua vez são identificadas a partir dos objetivos estratégicos da organização, contexto e necessidades de projetos, assim, as métricas e os procedimentos definidos são orientados por informações que a própria organização julga ser essencial.
+<p align = "justify">O planejamento do projeto de Medição se orienta através das necessidades de informação da organização, que por sua vez são identificadas a partir dos objetivos estratégicos da organização, contexto e necessidades de projetos, assim, as métricas e os procedimentos definidos são orientados por informações que a própria organização julga ser essencial.
 
-A execução da Medição compreende a integração dos procedimentos de Medição planejados ao processo de desenvolvimento de software, além da coleta, armazenamento, análise e comunicação dos dados.
+<p align = "justify">A execução da Medição compreende a integração dos procedimentos de Medição planejados ao processo de desenvolvimento de software, além da coleta, armazenamento, análise e comunicação dos dados.
 
-Para a realização de tais atividades, informações da base histórica da organização são utilizadas, caso realmente sejam pertinentes, como uma forma de melhor planejar e executar a medição com base em lições aprendidas de outras implantações.
+<p align = "justify">Para a realização de tais atividades, informações da base histórica da organização são utilizadas, caso realmente sejam pertinentes, como uma forma de melhor planejar e executar a medição com base em lições aprendidas de outras implantações.
 
-Os produtos de informações gerados na parte central do processo de Medição são utilizados tanto para apoiar o gerenciamento de projetos que fornece feedback sobre novas necessidades de informação, quanto para Avaliar a Medição, identificando melhorias para esse processo e armazenando-as na base histórica da organização.
+<p align = "justify">Os produtos de informações gerados na parte central do processo de Medição são utilizados tanto para apoiar o gerenciamento de projetos que fornece feedback sobre novas necessidades de informação, quanto para Avaliar a Medição, identificando melhorias para esse processo e armazenando-as na base histórica da organização.
 
-Neste trabalho, a ISO/IEC 15939 será utilizada apenas como embasamento para a criação do processo de medição de projeto, porém outros modelos terão mais relevância, como o GQM.
+<p align = "justify">Neste trabalho, a ISO/IEC 15939 será utilizada apenas como embasamento para a criação do processo de medição de projeto, porém outros modelos terão mais relevância, como o GQM.
 
-##### 1. 4. 2. GQM
+#### 1. 4. 2. GQM
 
-O GQM (Goal Question Metric), baseia-se na seleção de métricas orientadas a objetivos de Medição do projeto e da organização. A ideia dessa abordagem é, que para cada meta estabelecida, identificam-se questões possíveis de serem respondidas com análise de medidas coletadas, dessa forma a medição passa a ser peça fundamental para alcançar as metas da organização.
+<p align = "justify">O GQM (Goal Question Metric), baseia-se na seleção de métricas orientadas a objetivos de Medição do projeto e da organização. A ideia dessa abordagem é, que para cada meta estabelecida, identificam-se questões possíveis de serem respondidas com análise de medidas coletadas, dessa forma a medição passa a ser peça fundamental para alcançar as metas da organização.
 
-Esse método faz uso da abordagem top down (de cima para baixo), que resultando em uma estrutura com três níveis: nível onde é definido os objetivos da medição (Conceitual); nível que levanta as questões para alcançar os objetivos (Operacional); e nível onde é definido as métricas que irão resolver as questões geradas no nível anterior (Medida), tais níveis estão representados na Figura 1, abaixo.
+<p align = "justify">Esse método faz uso da abordagem top down (de cima para baixo), que resultando em uma estrutura com três níveis: nível onde é definido os objetivos da medição (Conceitual); nível que levanta as questões para alcançar os objetivos (Operacional); e nível onde é definido as métricas que irão resolver as questões geradas no nível anterior (Medida), tais níveis estão representados na Figura 1, abaixo.
 
 [IMAGEM]
 
-Para isso, o GQM é composto por 4 fases de atividades, sendo elas planejamento, definição, coleta de dados e interpretação.
+<p align = "justify">Para isso, o GQM é composto por 4 fases de atividades, sendo elas planejamento, definição, coleta de dados e interpretação.
 
-A primeira fase é o de planejamento, nela são selecionados os projetos para a aplicação de medição, definindo, caracterizando, e prevendo, resultando dessa forma em um plano de projeto. Esta fase é realizada para cumprir todos os requisitos básicos para fazer um programa de medição GQM com sucesso, incluindo a formação, o envolvimento gestão e planejamento do projeto.
+<p align = "justify">A primeira fase é o de planejamento, nela são selecionados os projetos para a aplicação de medição, definindo, caracterizando, e prevendo, resultando dessa forma em um plano de projeto. Esta fase é realizada para cumprir todos os requisitos básicos para fazer um programa de medição GQM com sucesso, incluindo a formação, o envolvimento gestão e planejamento do projeto.
 
-A fase seguinte é a de definição, durante a qual o programa de medição é definido e documentado. Esta fase identifica um objetivo, todas as questões, métricas e expectativas relacionadas (hipóteses) às medidas. Quando todas as atividades de definição são concluídas, a medida real pode começar.
+<p align = "justify">A fase seguinte é a de definição, durante a qual o programa de medição é definido e documentado. Esta fase identifica um objetivo, todas as questões, métricas e expectativas relacionadas (hipóteses) às medidas. Quando todas as atividades de definição são concluídas, a medida real pode começar.
 
-Na fase de coleta de dados, ocorre a coleta efetiva dos dados. Nesta fase, os formulários de coleta de dados são definidos, preenchidos e armazenados em um banco de dados de medição. Em seguida, o trabalho pode começar, utilizando os dados de medição coletados.
+<p align = "justify">Na fase de coleta de dados, ocorre a coleta efetiva dos dados. Nesta fase, os formulários de coleta de dados são definidos, preenchidos e armazenados em um banco de dados de medição. Em seguida, o trabalho pode começar, utilizando os dados de medição coletados.
 
-A última fase é a de interpretação, durante a qual os dados coletados são processados ​​em relação às métricas definidas através dos resultados da medição, que fornecem respostas às questões definidas, após as quais a realização da meta pode ser avaliada. Nesta fase, as medidas são usadas para responder às perguntas indicadas, e essas respostas são novamente usadas para ver se os objetivos declarados foram realmente alcançados.
+<p align = "justify">A última fase é a de interpretação, durante a qual os dados coletados são processados ​​em relação às métricas definidas através dos resultados da medição, que fornecem respostas às questões definidas, após as quais a realização da meta pode ser avaliada. Nesta fase, as medidas são usadas para responder às perguntas indicadas, e essas respostas são novamente usadas para ver se os objetivos declarados foram realmente alcançados.
 
-Para este projeto de medição, o GQM foi o principal modelo utilizado para a construção do processo. Todas as fases e artefatos do processo foram baseadas na estrutura do GQM descrita por Basili (1994).
+<p align = "justify">Para este projeto de medição, o GQM foi o principal modelo utilizado para a construção do processo. Todas as fases e artefatos do processo foram baseadas na estrutura do GQM descrita por <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">Basili (1994)</a>.
 
-##### 1. 4. 3. MPS-Br
+#### 1. 4. 3. MPS-Br
 
-MPS-Br (Modelo de Processo do Software Brasileiro), é um modelo de qualidade que agrupa recomendações de boas práticas em diferentes níveis de maturidade e capacidade. O modelo de referência MPS estabelece sete níveis de maturidade com uma combinação entre os processos e sua capacidade: A (Em Otimização), B (Gerenciando Quantitativamente), C (Definindo), D (Largamente Definido), E (Parcialmente Definido), F (Gerenciando) e G (Largamente Definido) – sendo o nível G o inicial e o nível A o mais avançado.
+<p align = "justify">MPS-Br (Modelo de Processo do Software Brasileiro), é um modelo de qualidade que agrupa recomendações de boas práticas em diferentes níveis de maturidade e capacidade. O modelo de referência MPS estabelece sete níveis de maturidade com uma combinação entre os processos e sua capacidade: A (Em Otimização), B (Gerenciando Quantitativamente), C (Definindo), D (Largamente Definido), E (Parcialmente Definido), F (Gerenciando) e G (Largamente Definido) – sendo o nível G o inicial e o nível A o mais avançado.
 
-O processo de medição, presente no nível F, pressupõe que as organizações definam suas métricas a partir de seus objetivos organizacionais e as utilizem para tomadas de decisão. Esse processo tem como propósito “coletar, armazenar, analisar e relatar os dados relativos aos produtos desenvolvidos e aos processos implementados na organização e em seus projetos, de forma a apoiar os objetivos organizacionais” (SOFTEX, 2011).
+<p align = "justify">O processo de medição, presente no nível F, pressupõe que as organizações definam suas métricas a partir de seus objetivos organizacionais e as utilizem para tomadas de decisão. Esse processo tem como propósito “coletar, armazenar, analisar e relatar os dados relativos aos produtos desenvolvidos e aos processos implementados na organização e em seus projetos, de forma a apoiar os objetivos organizacionais” <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(SOFTEX, 2011)</a>.
 
-Segundo SOFTEX (2011), os resultados esperados do Processo de Medição no MPS são:
+<p align = "justify">Segundo <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">SOFTEX (2011)</a>, os resultados esperados do Processo de Medição no MPS são:
 
 - Os objetivos de medição são estabelecidos e mantidos a partir dos objetivos de negócios da organização e das necessidades de informação de processos técnicos e gerenciais;
 - Possui um conjunto de medidas orientado pelos objetivos de medição, em que é identificado e definido, priorizado, documentado, revisado e, quando pertinente, atualizado;
@@ -141,15 +141,15 @@ Segundo SOFTEX (2011), os resultados esperados do Processo de Medição no MPS s
 - Os dados e os resultados das análises são armazenados;
 - Os dados e os resultados das análises são comunicados aos interessados e são utilizados para apoiar decisões.
 
-Os níveis de maturidade do MPS têm a natureza evolutiva, representados pelos atributos de processos, que determinam a capacidade do processo.
+<p align = "justify">Os níveis de maturidade do MPS têm a natureza evolutiva, representados pelos atributos de processos, que determinam a capacidade do processo.
 
-##### 1. 4. 4. Modelo de Processo
+#### 1. 4. 4. Modelo de Processo
 
-###### 1. 4. 4. 1. Processo principal
+##### 1. 4. 4. 1. Processo principal
 
 [Imagem]
 
-###### 1. 4. 4. 2. Fase de planejamento
+##### 1. 4. 4. 2. Fase de planejamento
 
 [Imagem]
 
@@ -161,7 +161,7 @@ Os níveis de maturidade do MPS têm a natureza evolutiva, representados pelos a
 | Selecionar área para melhoria | Nesta atividade, a equipe escolhe uma área para a melhoria baseando-se nos objetivos da organização | -- | Área de melhoria selecionada | Allan Nobre, Roger Lenke, Igor Gabriel |
 | Criar plano de projeto | Nesta atividade a equipe desenvolve um plano de projeto, com o objetivo de ser uma proposta a ser aprovada para a atividade de medição. | -- | Plano de Projeto | Toda a equipe |
 
-###### 1. 4. 4. 3. Fase de definição
+##### 1. 4. 4. 3. Fase de definição
 
 [IMAGEM]
 
@@ -179,7 +179,7 @@ Os níveis de maturidade do MPS têm a natureza evolutiva, representados pelos a
 | Produzir Plano de Medição | Nesta atividade é feito o Plano de Medição, que descreve todas as métricas diretas de maneira formal e textual, além das ferramentas de coleta e o responsável por realizá-las. | -- | Plano de Medição | Toda a equipe |
 | Revisar planos | Nesta atividade a equipe é responsável por revisar os planos desenvolvidos | Plano GQM, Plano de Análise e Plano de Medição | Planos Revisados | Toda a Equipe  |
 
-###### 1. 4. 4. 4. Fase de coleta de dados
+##### 1. 4. 4. 4. Fase de coleta de dados
 
 [IMAGEM]
 
@@ -191,7 +191,7 @@ Os níveis de maturidade do MPS têm a natureza evolutiva, representados pelos a
 | Coletar dados | Nesta atividade, os dados são coletados conforme o plano de medição | Plano de Medição | Dados coletados | Igor Gabriel |
 | Definir apresentação dos dados | Nesta atividade, a equipe define as maneiras nas quais os dados serão apresentados | Dados coletados | --- | Toda a equipe |
 
-###### 1. 4. 4. 5. Fase de interpretação
+##### 1. 4. 4. 5. Fase de interpretação
 
 [IMAGEM]
 
@@ -203,15 +203,15 @@ Os níveis de maturidade do MPS têm a natureza evolutiva, representados pelos a
 | Realizar sessão de feedback | Nesta atividade, a sessão preparada na atividade anterior é realizada | -- | -- | Toda a equipe |
 | Realizar interpretação dos dados | Aqui, a equipe GQM realiza a interpretação dos dados em conjunto com a equipe do projeto, de acordo com o definido no plano GQM | Dados coletados | Dados interpretados | Toda a equipe |
 
-#### 1. 5. Execução do Processo
+### 1. 5. Execução do Processo
 
-Para o primeiro ponto de controle da disciplina de Medição e Análise, o processo de medição definido na seção anterior foi realizado até a fase de definição. Por conta da natureza da disciplina e do relatório a ser entregue, algum dos artefatos do processo acabaram por ser integrados ao relatório.
+<p align = "justify">Para o primeiro ponto de controle da disciplina de Medição e Análise, o processo de medição definido na seção anterior foi realizado até a fase de definição. Por conta da natureza da disciplina e do relatório a ser entregue, algum dos artefatos do processo acabaram por ser integrados ao relatório.
 
-Nesta seção, será explicado como foi a realização do processo até essa fase, incluindo as seções do documento que compõem cada artefato.
+<p align = "justify">Nesta seção, será explicado como foi a realização do processo até essa fase, incluindo as seções do documento que compõem cada artefato.
 
-##### 1. 5. 1. Fase de Planejamento
+#### 1. 5. 1. Fase de Planejamento
 
-###### 1. 5. 1. 1. Atividade 01 - Definição da equipe GQM
+##### 1. 5. 1. 1. Atividade 01 - Definição da equipe GQM
 
 | Equipe de Medição |
 | :---: |
@@ -222,15 +222,15 @@ Nesta seção, será explicado como foi a realização do processo até essa fas
 | Josué Nascimento |
 | Roger Lenke |
 
-###### 1. 5. 1. 2. Atividade 02 - Selecionar área para melhoria
+##### 1. 5. 1. 2. Atividade 02 - Selecionar área para melhoria
 
-Nesta atividade, a equipe é responsável por definir a área para a melhoria com base nos objetivos estratégicos da organização, assim com os objetivos do projeto e o contexto. Segundo (SOLINGEN; BERGHOUT. 1999), as áreas para melhoria podem ser definidas ao se observar os objetivos particulares da organização, em conjunto com as quatro áreas básicas: custo, risco, tempo e qualidade.
+<p align = "justify">Nesta atividade, a equipe é responsável por definir a área para a melhoria com base nos objetivos estratégicos da organização, assim com os objetivos do projeto e o contexto. Segundo <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(SOLINGEN; BERGHOUT. 1999)</a>, as áreas para melhoria podem ser definidas ao se observar os objetivos particulares da organização, em conjunto com as quatro áreas básicas: custo, risco, tempo e qualidade.
 
-Ao analisar os objetivos estratégicos da organização descritos no tópico 1.2 é possível perceber que estes são genéricos e não são especialmente ligados com uma área de projeto. Apesar disso, estes objetivos fomentam e validam os objetivos do projeto, descritos no tópico 1.1.14, realizado pela equipe da disciplina de Gestão de Projetos e Portfólios. 
+<p align = "justify">Ao analisar os objetivos estratégicos da organização descritos no tópico 1.2 é possível perceber que estes são genéricos e não são especialmente ligados com uma área de projeto. Apesar disso, estes objetivos fomentam e validam os objetivos do projeto, descritos no tópico 1.1.14, realizado pela equipe da disciplina de Gestão de Projetos e Portfólios. 
 
-Portanto, a equipe definiu que a melhor forma de auxiliar à organização a atingir seus objetivos estratégicos seria desenvolvendo o projeto da melhor forma e com a maior qualidade possível. Logo, a área para melhoria escolhida como alvo de medição foi a área de qualidade.
+<p align = "justify">Portanto, a equipe definiu que a melhor forma de auxiliar à organização a atingir seus objetivos estratégicos seria desenvolvendo o projeto da melhor forma e com a maior qualidade possível. Logo, a área para melhoria escolhida como alvo de medição foi a área de qualidade.
 
-É importante ter em mente que o conceito de qualidade utilizado pela equipe é o definido na ISO 8402-1986, que define qualidade como o conjunto de todas as funcionalidades e características de um produto que possui a capacidade de satisfazer as necessidades definidas. Somado a isso, a equipe considerou qualidade como um produto com o mínimo de defeitos possível, entregue dentro das especificações de tempo e orçamento.
+<p align = "justify">É importante ter em mente que o conceito de qualidade utilizado pela equipe é o definido na ISO 8402-1986, que define qualidade como o conjunto de todas as funcionalidades e características de um produto que possui a capacidade de satisfazer as necessidades definidas. Somado a isso, a equipe considerou qualidade como um produto com o mínimo de defeitos possível, entregue dentro das especificações de tempo e orçamento.
 
 Com este contexto, é possível definir os objetivos de melhoria do projeto:
 
@@ -241,21 +241,21 @@ Com este contexto, é possível definir os objetivos de melhoria do projeto:
 - Garantir o uso do processo definido para desenvolvimento por parte da equipe de projeto.
 - Otimizar o tempo de trabalho da equipe de projeto.
 
-###### 1. 5. 1. 3. Atividade 03 - Criar plano de projeto
+##### 1. 5. 1. 3. Atividade 03 - Criar plano de projeto
 
-O plano de projeto é um artefato que tem como objetivo propor o programa de medição para a organização, apresentando o escopo do plano de medição, seus prazos estimados e as estruturas organizacionais necessárias para a sua organização.
+<p align = "justify">O plano de projeto é um artefato que tem como objetivo propor o programa de medição para a organização, apresentando o escopo do plano de medição, seus prazos estimados e as estruturas organizacionais necessárias para a sua organização.
 
-Parte da estrutura de um plano de projeto sugerida por (SOLINGEN; BERGHOUT. 1999) está contida neste relatório, de maneira que:
+<p align = "justify">Parte da estrutura de um plano de projeto sugerida por <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(SOLINGEN; BERGHOUT. 1999)</a> está contida neste relatório, de maneira que:
 
 - O resumo da gestão, que apresenta um resumo do plano de medição, pode ser encontrado no tópico Plano de Medição.
 - A introdução, que apresenta o escopo de medição e a relação do programa com os objetivos da organização, é composta pelo conteúdo do tópico de Introdução do Relatório, Atividade 02 - Selecionar área para melhoria e Plano de Medição.
 - Planejamento, que apresenta os problemas de gerência em relação ao programa de medição, assim como a lista de entregáveis e os prazos de entrega, é composta pelo tópico Processo e pelo tópico Cronograma.
 
-##### 1. 5. 2. Fase de Definição 
+#### 1. 5. 2. Fase de Definição 
 
-###### 1. 5. 2. 1. Atividade 04 - Definir objetivos de medição
+##### 1. 5. 2. 1. Atividade 04 - Definir objetivos de medição
 
-Os objetivos de medição são essenciais no plano de medição. Eles são derivados dos objetivos de melhoria descritos no tópico Selecionar área para melhoria. Para a definição destes objetivos, a equipe se baseou no framework descrito por Basili. Este modelo define que um objetivo é formado por três coordenadas (BASILI, 1994), sendo elas:
+<p align = "justify">Os objetivos de medição são essenciais no plano de medição. Eles são derivados dos objetivos de melhoria descritos no tópico Selecionar área para melhoria. Para a definição destes objetivos, a equipe se baseou no framework descrito por Basili. Este modelo define que um objetivo é formado por três coordenadas <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(BASILI, 1994)</a>, sendo elas:
 
 - O problema;
 - O objetivo;
@@ -263,43 +263,43 @@ Os objetivos de medição são essenciais no plano de medição. Eles são deriv
 
 Os objetivos de medição definidos podem ser encontrados no primeiro tópico da seção Plano de Medição.
 
-###### 1. 5. 2. 2. Atividade 05 - Definir questões e hipóteses
+##### 1. 5. 2. 2. Atividade 05 - Definir questões e hipóteses
 
-A atividade de definir questões e hipóteses corresponde a um refinamento operacional com a função de  quantificar os objetivos medição em questões que possam ser respondidas de maneira quantitativa. Dessa forma, os objetivos de melhoria derivados dos interesses da organização podem ser avaliados, e assim é possível responder se um objetivo foi ou não atingido.
+<p align = "justify">A atividade de definir questões e hipóteses corresponde a um refinamento operacional com a função de  quantificar os objetivos medição em questões que possam ser respondidas de maneira quantitativa. Dessa forma, os objetivos de melhoria derivados dos interesses da organização podem ser avaliados, e assim é possível responder se um objetivo foi ou não atingido.
 
 As questões e hipóteses definidas podem ser encontradas no tópico Questões, dentro da seção Plano de Medição.
 
-###### 1. 5. 2. 3. Revisar questões
+##### 1. 5. 2. 3. Revisar questões
 
-Esta atividade tem como objetivo revisar e verificar se as questões criadas estão condizentes com os objetivos de medição. Ela foi realizada por diversos membros de equipe, e será realizada novamente após o feedback provido pela avaliação por pares realizada na disciplina de Medição e Análise, além do feedback provido pelos monitores.
+<p align = "justify">Esta atividade tem como objetivo revisar e verificar se as questões criadas estão condizentes com os objetivos de medição. Ela foi realizada por diversos membros de equipe, e será realizada novamente após o feedback provido pela avaliação por pares realizada na disciplina de Medição e Análise, além do feedback provido pelos monitores.
 
 
-###### 1. 5. 2. 5. Definir métricas
+##### 1. 5. 2. 5. Definir métricas
 
-A definição de métricas tem como função definir quais medições devem ser realizadas para que as questões sejam respondidas, e, portanto, seja possível avaliar a realização ou não dos objetivos estratégicos da organização.
+<p align = "justify">A definição de métricas tem como função definir quais medições devem ser realizadas para que as questões sejam respondidas, e, portanto, seja possível avaliar a realização ou não dos objetivos estratégicos da organização.
 
 As métricas definidas para o projeto podem ser encontradas no tópico Métricas do Plano de Medição.
 
-###### 1. 5. 2. 6. Produzir plano GQM
+##### 1. 5. 2. 6. Produzir plano GQM
 
-O plano de GQM tem como função descrever o refinamento dos objetivos estratégicos da organização em objetivos de melhoria, objetivos de medição, questões e, finalmente, métricas.
+<p align = "justify">O plano de GQM tem como função descrever o refinamento dos objetivos estratégicos da organização em objetivos de melhoria, objetivos de medição, questões e, finalmente, métricas.
 
-O conteúdo originalmente contido neste plano pode ser encontrado parcialmente na explanação de como foram feitas as atividades da fase de definição, assim como também na seção Plano de Medição.
+<p align = "justify"> O conteúdo originalmente contido neste plano pode ser encontrado parcialmente na explanação de como foram feitas as atividades da fase de definição, assim como também na seção Plano de Medição.
 
-###### 1. 5. 2. 8. Produzir Plano de Medição
+##### 1. 5. 2. 8. Produzir Plano de Medição
 
-O plano de medição é o artefato responsável por definir quais serão as medições feitas, como serão feitas, quais serão as ferramentas utilizadas, quais serão os indicadores de comparação utilizados, além de explicitar o responsável por realizar esta medição e a quais questões ela procura responder.
+<p align = "justify">O plano de medição é o artefato responsável por definir quais serão as medições feitas, como serão feitas, quais serão as ferramentas utilizadas, quais serão os indicadores de comparação utilizados, além de explicitar o responsável por realizar esta medição e a quais questões ela procura responder.
 
 O plano de medição pode ser encontrado na seção Plano de Medição.
 
-###### 1. 5. 2. 9.  Revisar planos
+##### 1. 5. 2. 9.  Revisar planos
 
-A atividade de revisar planos visa garantir a completude e consistência desses artefatos. 
+<p align = "justify"> A atividade de revisar planos visa garantir a completude e consistência desses artefatos. 
 Como muito do conteúdo destes artefatos está disseminado do decorrer do relatório, esta atividade foi realizada com a revisão do mesmo.
 
-### 2. PLANO DE MEDIÇÃO
+## 2. PLANO DE MEDIÇÃO
 
-#### 2. 1. Objetivos de Medição
+### 2. 1. Objetivos de Medição
 
 | **Analisar** | o código |
 | :---: | :---: |
@@ -945,9 +945,9 @@ Como muito do conteúdo destes artefatos está disseminado do decorrer do relat�
 
 #####  2. 3. 3. CLOC
 
-O CLOC, auxilia na documentação do código, permitindo uma boa manutenibilidade do código entre os membros do desenvolvimento.
+<p align = "justify">O CLOC, auxilia na documentação do código, permitindo uma boa manutenibilidade do código entre os membros do desenvolvimento.
 
-Um código bem documentado permite com que se otimize tempo no momento de manutenção do código, pois oferece um entendimento do que se passa em determinado trecho de código.
+<p align = "justify">Um código bem documentado permite com que se otimize tempo no momento de manutenção do código, pois oferece um entendimento do que se passa em determinado trecho de código.
 
 <table>
 	<tbody>
@@ -1027,7 +1027,7 @@ Um código bem documentado permite com que se otimize tempo no momento de manute
 
 #####  2. 3. 4. Nível de conhecimento
 
-O nível de conhecimento da equipe de desenvolvimento auxilia no entendimento de como pode-se acontecer as divisões de tarefas, permitindo uma melhor gerência e administração dos recursos humanos envolvidos no projeto.
+<p align = "justify">O nível de conhecimento da equipe de desenvolvimento auxilia no entendimento de como pode-se acontecer as divisões de tarefas, permitindo uma melhor gerência e administração dos recursos humanos envolvidos no projeto.
 
 <table>
 	<tbody>
@@ -1098,7 +1098,7 @@ O nível de conhecimento da equipe de desenvolvimento auxilia no entendimento de
 	</tbody>
 </table>
 
-#####  2. 3. 5. Variabilidade de pontos por historia
+####  2. 3. 5. Variabilidade de pontos por historia
 
 <table>
 	<tbody>
@@ -1176,11 +1176,11 @@ O nível de conhecimento da equipe de desenvolvimento auxilia no entendimento de
 	</tbody>
 </table>
 
-#####  2. 3. 6. _Burndown_ da _Sprint_
+####  2. 3. 6. _Burndown_ da _Sprint_
 
-O gráfico <i>burndown</i> é utilizado para medir  o progresso das tarefas realizadas por uma equipe(Talby,2009). Nele se apresenta uma diferença entre o número de pontos planejados e o número de pontos entregues na sprint. Essa métrica indica se a equipe de projeto está concluindo as tarefas mais rápido ou mais lentamente que o esperado.
+<p align = "justify">O gráfico <i>burndown</i> é utilizado para medir  o progresso das tarefas realizadas por uma equipe(Talby,2009). Nele se apresenta uma diferença entre o número de pontos planejados e o número de pontos entregues na sprint. Essa métrica indica se a equipe de projeto está concluindo as tarefas mais rápido ou mais lentamente que o esperado.
 
-Se a diferença entre o número de pontos estimados e o realizado for grande, isso pode significar que houve um erro de estimativa e tal desvio deve ser monitorado ao longo do projeto. O gráfico <i>burndown</i> permite que as equipes possam monitorar seu progresso e visualizar tendências (GUSTAFSSON, 2011) permitindo saber quanto ainda falta ser desenvolvido para concluir a meta da iteração (SCHWABER e SUTHERLAND, 2013).
+<p align = "justify">Se a diferença entre o número de pontos estimados e o realizado for grande, isso pode significar que houve um erro de estimativa e tal desvio deve ser monitorado ao longo do projeto. O gráfico <i>burndown</i> permite que as equipes possam monitorar seu progresso e visualizar tendências <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(GUSTAFSSON, 2011)</a> permitindo saber quanto ainda falta ser desenvolvido para concluir a meta da iteração <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(SCHWABER e SUTHERLAND, 2013)</a>.
 
 <table>
 	<tbody>
@@ -1251,9 +1251,9 @@ Se a diferença entre o número de pontos estimados e o realizado for grande, is
 	</tbody>
 </table>
 
-#####  2. 3. 7. Cobertura de testes automatizados
+####  2. 3. 7. Cobertura de testes automatizados
 
-A atividade de teste de software é uma atividade dinâmica e tem como objetivo demonstrar que o software funcionou conforme previsto (DELAMARO, MALDONADO e JINO, 2007), teste automatizados são pedaços de código que executam funcionalidades do sistema simulando verificações automáticas a fim de encontrar erros . A cobertura de testes automatizados é uma métrica que busca comparar o quanto de testes automatizados foram realizados em relação ao número total de casos de testes  (SWAMINATHAN e JAIN, 2012; TALBY e DUBINSKY 2009; DUBINSKY et al. 2005). Esta métrica é útil quando se deseja aumentar o percentual de cobertura de testes automatizados no sistema (GUSTAFSSON, 2011).
+<p align = "justify">A atividade de teste de software é uma atividade dinâmica e tem como objetivo demonstrar que o software funcionou conforme previsto <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(DELAMARO, MALDONADO e JINO, 2007)</a>, teste automatizados são pedaços de código que executam funcionalidades do sistema simulando verificações automáticas a fim de encontrar erros . A cobertura de testes automatizados é uma métrica que busca comparar o quanto de testes automatizados foram realizados em relação ao número total de casos de testes <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas"> (SWAMINATHAN e JAIN, 2012; TALBY e DUBINSKY 2009; DUBINSKY et al. 2005)</a>. Esta métrica é útil quando se deseja aumentar o percentual de cobertura de testes automatizados no sistema <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(GUSTAFSSON, 2011)</a>.
 
 <table>
 	<tbody>
@@ -1334,9 +1334,9 @@ A atividade de teste de software é uma atividade dinâmica e tem como objetivo 
 	</tbody>
 </table>
 
-#####  2. 3. 8. Tempo de ciclo para concluir uma tarefa
+####  2. 3. 8. Tempo de ciclo para concluir uma tarefa
 
-Os tempo de ciclo de tempo desde que uma tarefa inicia até sua conclusão. Esta métrica revela a capacidade do processo de desenvolvimento ajudando a prever a quantidade de trabalho em andamento que será entregue (SKARIN, 2009).
+<p align = "justify">Os tempo de ciclo de tempo desde que uma tarefa inicia até sua conclusão. Esta métrica revela a capacidade do processo de desenvolvimento ajudando a prever a quantidade de trabalho em andamento que será entregue <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(SKARIN, 2009)</a>.
 
 <table>
 	<tbody>
@@ -1411,9 +1411,9 @@ Os tempo de ciclo de tempo desde que uma tarefa inicia até sua conclusão. Esta
 	</tbody>
 </table>
 
-#####  2. 3. 9. Funcionalidades testadas e entregues
+####  2. 3. 9. Funcionalidades testadas e entregues
 
-RTF representa quantas funcionalidades com qualidade (testadas) são fornecidas ao cliente em cada iteração (MISHRA, 2012). 
+<p align = "justify">RTF representa quantas funcionalidades com qualidade (testadas) são fornecidas ao cliente em cada iteração <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(MISHRA, 2012)</a>. 
 
 
 <table>
@@ -1492,7 +1492,7 @@ RTF representa quantas funcionalidades com qualidade (testadas) são fornecidas 
 	</tbody>
 </table>
 
-####  2. 4. Abstraction Sheet
+###  2. 4. Abstraction Sheet
 
 - Garantir a Qualidade do código - Acompanhar a manutenibilidade do código produzido
 
@@ -1681,9 +1681,11 @@ RTF representa quantas funcionalidades com qualidade (testadas) são fornecidas 
 
 ### 2. 6. CRONOGRAMA
 
-O cronograma abaixo representa os prazos das atividades necessárias para a realização e documentação do processo de medição, de acordo com as datas que abrangem toda a release 2, dividida em sprints, do projeto do Grupo 3 da disciplina de Gestão de Projetos e Portfólios de Software. Assim como a definição dos responsáveis por cada atividade. Certos papéis e prazos de entrega definidos para as atividades podem estar sujeitos a alterações durante a execução, devido a fatores externos como mudanças organizacionais e surgimento de impedimentos no projeto.
+<p align = "justify">O cronograma abaixo representa os prazos das atividades necessárias para a realização e documentação do processo de medição, de acordo com as datas que abrangem toda a release 2, dividida em sprints, do projeto do Grupo 3 da disciplina de Gestão de Projetos e Portfólios de Software. Assim como a definição dos responsáveis por cada atividade. Certos papéis e prazos de entrega definidos para as atividades podem estar sujeitos a alterações durante a execução, devido a fatores externos como mudanças organizacionais e surgimento de impedimentos no projeto.
 
 [IMAGEM]
+
+## 3. RESULTADOS ESPERADOS
 
 ## 4. REFERÊNCIAS BIBLIOGRÁFICAS
 > BASILI, V. R.; WEISS, D. M. A Methodology for Collecting Valid Software Engineering Data. IEEE Transactions on Software Engineering, Los Alamitos, v. SE-10, November 1984
@@ -1727,3 +1729,5 @@ O cronograma abaixo representa os prazos das atividades necessárias para a real
 > KNIBERG, H.; SKARIN, M. Kanban e Scrum - obtendo o melhor de ambos. InfoQ Brasil, 2009.
 
 > SOLINGEN, R. V.; BERGHOUT, E. The Goal/Question/Metric Method: a practical guide for quality improvement of software development.
+
+[Início](#1-projeto-de-medi%C3%87%C3%83o)
