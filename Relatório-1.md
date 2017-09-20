@@ -289,7 +289,9 @@ As questões e hipóteses definidas podem ser encontradas no tópico Questões, 
 
 ##### 1. 5. 2. 4. Revisar ou produzir um modelo de processo de software
 
-<p align = "justify">A equipe de desenvolvimento do projeto a ser medido não possuía um modelo de processo oficialmente modelado, assim, com essa atividade, foi produzido um modelo de processo de Software através do histórico de desenvolvimento da disciplina de GPP, onde a própria equipe de desenvolvimento participou da criação deste, visto que já estavam em posse do conhecimento a respeito do processo que utilizariam para desenvolver o software, faltando, somente, a modelagem formal deste.</p>
+<p align = "justify">A equipe de desenvolvimento do projeto a ser medido não possuía um modelo de processo oficialmente modelado, assim, com essa atividade, foi produzido um modelo de processo de Software através do histórico de desenvolvimento da disciplina de GPP, onde a própria equipe de desenvolvimento participou da criação deste, visto que já estavam em posse do conhecimento a respeito do processo que utilizariam para desenvolver o software, faltando, somente, a modelagem formal deste, que pode ser visualizado abaixo:</p>
+
+![Processo de GPP](https://raw.githubusercontent.com/wiki/FGA-MED/Ominitrix/Imagens/GPP_PROCESS.png)
 
 ##### 1. 5. 2. 5. Definir métricas
 
