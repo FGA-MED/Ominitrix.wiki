@@ -38,6 +38,37 @@
 
       * [1. 4. 4. 2. 1. Atividades](#1-4-4-2-1-atividades)  
 
+    * [1. 4. 4. 3. Fase de definição](#1-4-4-3-fase-de-defini%C3%A7%C3%A3o)  
+
+      * [1. 4. 4. 3. 1. Atividades](#1-4-4-3-1-atividades)  
+
+    * [1. 4. 4. 4. Fase de coleta de dados](#1-4-4-4-fase-de-coleta-de-dados)  
+
+      * [1. 4. 4. 4. 1. Atividades](#1-4-4-4-1-atividades)  
+
+    * [1. 4. 4. 5. Fase de interpretação](#1-4-4-5-fase-de-interpreta%C3%A7%C3%A3o)  
+
+      * [1. 4. 4. 5. 1. Atividades](#1-4-4-5-1-atividades)  
+
+* [1. 5. Execução do Processo](#1-5-execu%C3%A7%C3%A3o-do-processo)  
+
+  * [1. 5. 1. Fase de Planejamento](#1-5-1-fase-de-planejamento)  
+
+    * [1. 5. 1. 1. Atividade 01 - Definição da equipe GQM](#1-5-1-1-atividade-01---defini%C3%A7%C3%A3o-da-equipe-gqm)
+
+    * [1. 5. 1. 2. Atividade 02 - Selecionar área para melhoria](#1-5-1-2-atividade-02---selecionar-%C3%A1rea-para-melhoria)
+
+    * [1. 5. 1. 3. Atividade 03 - Criar plano de projeto](#1-5-1-3-atividade-03---criar-plano-de-projeto)
+
+  * [1. 5. 2. Fase de Definição](#1-5-2-fase-de-defini%C3%A7%C3%A3o)  
+
+    * [1. 5. 2. 1. Atividade 04 - Definir objetivos de medição](#1-5-2-1-atividade-04---definir-objetivos-de-medi%C3%A7%C3%A3o)
+
+    * [1. 5. 2. 2. Atividade 05 - Definir questões e hipóteses](#1-5-2-2-atividade-05---definir-quest%C3%B5es-e-hip%C3%B3teses)
+
+    * [1. 5. 2. 3. Revisar questões](#1-5-2-3-revisar-quest%C3%B5es)
+
+
 -----
 
 ## 1. PROJETO DE MEDIÇÃO
