@@ -300,6 +300,12 @@ As métricas definidas para o projeto podem ser encontradas no tópico Métricas
 
 <p align = "justify"> O conteúdo originalmente contido neste plano pode ser encontrado parcialmente na explanação de como foram feitas as atividades da fase de definição, assim como também na seção Plano de Medição.
 
+##### 1. 5. 2. 7. Produzir Plano de Análise
+
+<p align = "justify">O plano de Análise simula a interpretação dos dados coletados de acordo com o plano GQM, antes das verdadeiras medições começarem. O objetivo principal do plano de análise é descrever como a informação mais relevante da medição é processada de tal forma que pode ser facilmente interpretada pela equipe do projeto.</p>
+
+<p align = "justify">O plano de análise foi mapeado neste relatório através da seção Plano de Medição, onde trata-se dos indicadores.</p>
+
 ##### 1. 5. 2. 8. Produzir Plano de Medição
 
 <p align = "justify">O plano de medição é o artefato responsável por definir quais serão as medições feitas, como serão feitas, quais serão as ferramentas utilizadas, quais serão os indicadores de comparação utilizados, além de explicitar o responsável por realizar esta medição e a quais questões ela procura responder.
