@@ -105,6 +105,197 @@ Os produtos de informações gerados na parte central do processo de Medição s
 
 Neste trabalho, a ISO/IEC 15939 será utilizada apenas como embasamento para a criação do processo de medição de projeto, porém outros modelos terão mais relevância, como o GQM.
 
+##### 1. 4. 2. GQM
+
+O GQM (Goal Question Metric), baseia-se na seleção de métricas orientadas a objetivos de Medição do projeto e da organização. A ideia dessa abordagem é, que para cada meta estabelecida, identificam-se questões possíveis de serem respondidas com análise de medidas coletadas, dessa forma a medição passa a ser peça fundamental para alcançar as metas da organização.
+
+Esse método faz uso da abordagem top down (de cima para baixo), que resultando em uma estrutura com três níveis: nível onde é definido os objetivos da medição (Conceitual); nível que levanta as questões para alcançar os objetivos (Operacional); e nível onde é definido as métricas que irão resolver as questões geradas no nível anterior (Medida), tais níveis estão representados na Figura 1, abaixo.
+
+[IMAGEM]
+
+Para isso, o GQM é composto por 4 fases de atividades, sendo elas planejamento, definição, coleta de dados e interpretação.
+
+A primeira fase é o de planejamento, nela são selecionados os projetos para a aplicação de medição, definindo, caracterizando, e prevendo, resultando dessa forma em um plano de projeto. Esta fase é realizada para cumprir todos os requisitos básicos para fazer um programa de medição GQM com sucesso, incluindo a formação, o envolvimento gestão e planejamento do projeto.
+
+A fase seguinte é a de definição, durante a qual o programa de medição é definido e documentado. Esta fase identifica um objetivo, todas as questões, métricas e expectativas relacionadas (hipóteses) às medidas. Quando todas as atividades de definição são concluídas, a medida real pode começar.
+
+Na fase de coleta de dados, ocorre a coleta efetiva dos dados. Nesta fase, os formulários de coleta de dados são definidos, preenchidos e armazenados em um banco de dados de medição. Em seguida, o trabalho pode começar, utilizando os dados de medição coletados.
+
+A última fase é a de interpretação, durante a qual os dados coletados são processados ​​em relação às métricas definidas através dos resultados da medição, que fornecem respostas às questões definidas, após as quais a realização da meta pode ser avaliada. Nesta fase, as medidas são usadas para responder às perguntas indicadas, e essas respostas são novamente usadas para ver se os objetivos declarados foram realmente alcançados.
+
+Para este projeto de medição, o GQM foi o principal modelo utilizado para a construção do processo. Todas as fases e artefatos do processo foram baseadas na estrutura do GQM descrita por Basili (1994).
+
+##### 1. 4. 3. MPS-Br
+
+MPS-Br (Modelo de Processo do Software Brasileiro), é um modelo de qualidade que agrupa recomendações de boas práticas em diferentes níveis de maturidade e capacidade. O modelo de referência MPS estabelece sete níveis de maturidade com uma combinação entre os processos e sua capacidade: A (Em Otimização), B (Gerenciando Quantitativamente), C (Definindo), D (Largamente Definido), E (Parcialmente Definido), F (Gerenciando) e G (Largamente Definido) – sendo o nível G o inicial e o nível A o mais avançado.
+
+O processo de medição, presente no nível F, pressupõe que as organizações definam suas métricas a partir de seus objetivos organizacionais e as utilizem para tomadas de decisão. Esse processo tem como propósito “coletar, armazenar, analisar e relatar os dados relativos aos produtos desenvolvidos e aos processos implementados na organização e em seus projetos, de forma a apoiar os objetivos organizacionais” (SOFTEX, 2011).
+
+Segundo SOFTEX (2011), os resultados esperados do Processo de Medição no MPS são:
+
+- Os objetivos de medição são estabelecidos e mantidos a partir dos objetivos de negócios da organização e das necessidades de informação de processos técnicos e gerenciais;
+- Possui um conjunto de medidas orientado pelos objetivos de medição, em que é identificado e definido, priorizado, documentado, revisado e, quando pertinente, atualizado;
+- Os procedimentos para a coleta e o armazenamento de medidas são especificados;
+- Os procedimentos para a análise das medidas são especificados;
+- Os dados requeridos são coletados e analisados;
+- Os dados e os resultados das análises são armazenados;
+- Os dados e os resultados das análises são comunicados aos interessados e são utilizados para apoiar decisões.
+
+Os níveis de maturidade do MPS têm a natureza evolutiva, representados pelos atributos de processos, que determinam a capacidade do processo.
+
+##### 1. 4. 4. Modelo de Processo
+
+###### 1. 4. 4. 1. Processo principal
+
+[Imagem]
+
+###### 1. 4. 4. 2. Fase de planejamento
+
+[Imagem]
+
+###### 1. 4. 4. 2. 1. Atividades
+
+| **Atividade** | **Descrição da Atividade** | **Entrada** | **Saída** | **Responsáveis** |
+| --- | --- | --- | --- | --- |
+| Estabelecer o time GQM | Nesta atividade, a equipe GQM é estabelecida | -- | Equipe GQM | Toda a equipe |
+| Selecionar área para melhoria | Nesta atividade, a equipe escolhe uma área para a melhoria baseando-se nos objetivos da organização | -- | Área de melhoria selecionada | Allan Nobre, Roger Lenke, Igor Gabriel |
+| Criar plano de projeto | Nesta atividade a equipe desenvolve um plano de projeto, com o objetivo de ser uma proposta a ser aprovada para a atividade de medição. | -- | Plano de Projeto | Toda a equipe |
+
+###### 1. 4. 4. 3. Fase de definição
+
+[IMAGEM]
+
+###### 1. 4. 4. 3. 1. Atividades
+
+| **Atividade** | **Descrição da Atividade** | **Entrada** | **Saída** | **Responsáveis** |
+| --- | --- | --- | --- | --- |
+| Definir objetivos de medição | Nesta atividade, os objetivos de medição são derivados com base nos objetivos do projeto e da organização. | -- | Objetivos de medição | Toda a equipe |
+| Definir questões e hipóteses | Com base nos objetivos de medição, a equipe define questões para serem respondidas com as medidas, assim como os resultados esperados (hipóteses). | Objetivos de medição | Questões e Hipóteses | Toda a equipe |
+| Revisar questões | Nesta atividade, a equipe revisa as questões definidas na atividade anterior de maneira a verificar se estão condizentes com os objetivos definidos. | Questões e Hipóteses | Questões e Hipóteses revisadas | Toda a equipe |
+| Revisar ou produzir um modelo de processo de software | Nesta atividade, a equipe GQM é responsável por revisar um modelo de processo de software utilizado pela equipe de projeto ou produzir um desses modelos caso não exista. | Possível modelo existente | Modelo criado ou revisado | Igor Gabriel |
+| Definir métricas | Nesta atividade, a equipe define as métricas que serão colhidas e usadas para responder às questões definidas. | Questões | Métricas definidas | Toda a Equipe |
+| Produzir plano GQM | Nesta atividade, a equipe produz o plano GQM, que descreve a trajetória dos objetivos do produto e da organização, para seu refinamento em questões e em métricas, além da maneira de interpretar os dados. | Objetivos do Projeto e da Organização;Métricas;Questões | Plano GQM | Toda a equipe |
+| Produzir Plano de Análise | Nesta atividade, a equipe produz o plano de análise, que simula a análise das medições definidas no plano GQM. | Plano de medição;Métricas | Plano de Análise | Toda a equipe |
+| Produzir Plano de Medição | Nesta atividade é feito o Plano de Medição, que descreve todas as métricas diretas de maneira formal e textual, além das ferramentas de coleta e o responsável por realizá-las. | -- | Plano de Medição | Toda a equipe |
+| Revisar planos | Nesta atividade a equipe é responsável por revisar os planos desenvolvidos | Plano GQM, Plano de Análise e Plano de Medição | Planos Revisados | Toda a Equipe  |
+
+###### 1. 4. 4. 4. Fase de coleta de dados
+
+[IMAGEM]
+
+###### 1. 4. 4. 4. 1. Atividades
+
+| **Atividade** | **Descrição da Atividade** | **Entrada** | **Saída** | **Responsáveis** |
+| --- | --- | --- | --- | --- |
+| Testar ferramentas | Nesta atividade, as ferramentas para a coleta dos dados definidas no plano de medição são testadas e configuradas | -- | --- | Igor Gabriel |
+| Coletar dados | Nesta atividade, os dados são coletados conforme o plano de medição | Plano de Medição | Dados coletados | Igor Gabriel |
+| Definir apresentação dos dados | Nesta atividade, a equipe define as maneiras nas quais os dados serão apresentados | Dados coletados | --- | Toda a equipe |
+
+###### 1. 4. 4. 5. Fase de interpretação
+
+[IMAGEM]
+
+###### 1. 4. 4. 5. 1. Atividades
+
+| **Atividade** | **Descrição da Atividade** | **Entrada** | **Saída** | **Responsáveis** |
+| --- | --- | --- | --- | --- |
+| Preparar sessão de feedback | Aqui, a equipe prepara a sessão de feedback, utilizando as maneiras definidas na fase anterior | -- | --- | Toda a equipe |
+| Realizar sessão de feedback | Nesta atividade, a sessão preparada na atividade anterior é realizada | -- | -- | Toda a equipe |
+| Realizar interpretação dos dados | Aqui, a equipe GQM realiza a interpretação dos dados em conjunto com a equipe do projeto, de acordo com o definido no plano GQM | Dados coletados | Dados interpretados | Toda a equipe |
+
+#### 1. 5. Execução do Processo
+
+Para o primeiro ponto de controle da disciplina de Medição e Análise, o processo de medição definido na seção anterior foi realizado até a fase de definição. Por conta da natureza da disciplina e do relatório a ser entregue, algum dos artefatos do processo acabaram por ser integrados ao relatório.
+
+Nesta seção, será explicado como foi a realização do processo até essa fase, incluindo as seções do documento que compõem cada artefato.
+
+##### 1. 5. 1. Fase de Planejamento
+
+###### 1. 5. 1. 1. Atividade 01 - Definição da equipe GQM
+
+| Equipe de Medição |
+| :---: |
+| Allan Jefrey |
+| Anna Thaís |
+| Hugo Neves |
+| Igor Gabriel |
+| Josué Nascimento |
+| Roger Lenke |
+
+###### 1. 5. 1. 2. Atividade 02 - Selecionar área para melhoria
+
+Nesta atividade, a equipe é responsável por definir a área para a melhoria com base nos objetivos estratégicos da organização, assim com os objetivos do projeto e o contexto. Segundo (SOLINGEN; BERGHOUT. 1999), as áreas para melhoria podem ser definidas ao se observar os objetivos particulares da organização, em conjunto com as quatro áreas básicas: custo, risco, tempo e qualidade.
+
+Ao analisar os objetivos estratégicos da organização descritos no tópico 1.2 é possível perceber que estes são genéricos e não são especialmente ligados com uma área de projeto. Apesar disso, estes objetivos fomentam e validam os objetivos do projeto, descritos no tópico 1.1.14, realizado pela equipe da disciplina de Gestão de Projetos e Portfólios. 
+
+Portanto, a equipe definiu que a melhor forma de auxiliar à organização a atingir seus objetivos estratégicos seria desenvolvendo o projeto da melhor forma e com a maior qualidade possível. Logo, a área para melhoria escolhida como alvo de medição foi a área de qualidade.
+
+É importante ter em mente que o conceito de qualidade utilizado pela equipe é o definido na ISO 8402-1986, que define qualidade como o conjunto de todas as funcionalidades e características de um produto que possui a capacidade de satisfazer as necessidades definidas. Somado a isso, a equipe considerou qualidade como um produto com o mínimo de defeitos possível, entregue dentro das especificações de tempo e orçamento.
+
+Com este contexto, é possível definir os objetivos de melhoria do projeto:
+
+- Melhorar a produtividade da equipe projeto;
+- Melhorar a qualidade do código entregue;
+- Garantir a conformidade dos requisitos para as necessidades do cliente;
+- Garantir o trabalho contínuo da equipe de projeto;
+- Garantir o uso do processo definido para desenvolvimento por parte da equipe de projeto.
+- Otimizar o tempo de trabalho da equipe de projeto.
+
+###### 1. 5. 1. 3. Atividade 03 - Criar plano de projeto
+
+O plano de projeto é um artefato que tem como objetivo propor o programa de medição para a organização, apresentando o escopo do plano de medição, seus prazos estimados e as estruturas organizacionais necessárias para a sua organização.
+
+Parte da estrutura de um plano de projeto sugerida por (SOLINGEN; BERGHOUT. 1999) está contida neste relatório, de maneira que:
+
+- O resumo da gestão, que apresenta um resumo do plano de medição, pode ser encontrado no tópico Plano de Medição.
+- A introdução, que apresenta o escopo de medição e a relação do programa com os objetivos da organização, é composta pelo conteúdo do tópico de Introdução do Relatório, Atividade 02 - Selecionar área para melhoria e Plano de Medição.
+- Planejamento, que apresenta os problemas de gerência em relação ao programa de medição, assim como a lista de entregáveis e os prazos de entrega, é composta pelo tópico Processo e pelo tópico Cronograma.
+
+##### 1. 5. 2. Fase de Definição 
+
+###### 1. 5. 2. 1. Atividade 04 - Definir objetivos de medição
+
+Os objetivos de medição são essenciais no plano de medição. Eles são derivados dos objetivos de melhoria descritos no tópico Selecionar área para melhoria. Para a definição destes objetivos, a equipe se baseou no framework descrito por Basili. Este modelo define que um objetivo é formado por três coordenadas (BASILI, 1994), sendo elas:
+
+- O problema;
+- O objetivo;
+- O ponto de vista.
+
+Os objetivos de medição definidos podem ser encontrados no primeiro tópico da seção Plano de Medição.
+
+###### 1. 5. 2. 2. Atividade 05 - Definir questões e hipóteses
+
+A atividade de definir questões e hipóteses corresponde a um refinamento operacional com a função de  quantificar os objetivos medição em questões que possam ser respondidas de maneira quantitativa. Dessa forma, os objetivos de melhoria derivados dos interesses da organização podem ser avaliados, e assim é possível responder se um objetivo foi ou não atingido.
+
+As questões e hipóteses definidas podem ser encontradas no tópico Questões, dentro da seção Plano de Medição.
+
+###### 1. 5. 2. 3. Revisar questões
+
+Esta atividade tem como objetivo revisar e verificar se as questões criadas estão condizentes com os objetivos de medição. Ela foi realizada por diversos membros de equipe, e será realizada novamente após o feedback provido pela avaliação por pares realizada na disciplina de Medição e Análise, além do feedback provido pelos monitores.
+
+
+###### 1. 5. 2. 5. Definir métricas
+
+A definição de métricas tem como função definir quais medições devem ser realizadas para que as questões sejam respondidas, e, portanto, seja possível avaliar a realização ou não dos objetivos estratégicos da organização.
+
+As métricas definidas para o projeto podem ser encontradas no tópico Métricas do Plano de Medição.
+
+###### 1. 5. 2. 6. Produzir plano GQM
+
+O plano de GQM tem como função descrever o refinamento dos objetivos estratégicos da organização em objetivos de melhoria, objetivos de medição, questões e, finalmente, métricas.
+
+O conteúdo originalmente contido neste plano pode ser encontrado parcialmente na explanação de como foram feitas as atividades da fase de definição, assim como também na seção Plano de Medição.
+
+###### 1. 5. 2. 8. Produzir Plano de Medição
+
+O plano de medição é o artefato responsável por definir quais serão as medições feitas, como serão feitas, quais serão as ferramentas utilizadas, quais serão os indicadores de comparação utilizados, além de explicitar o responsável por realizar esta medição e a quais questões ela procura responder.
+
+O plano de medição pode ser encontrado na seção Plano de Medição.
+
+###### 1. 5. 2. 9.  Revisar planos
+
+A atividade de revisar planos visa garantir a completude e consistência desses artefatos. 
+Como muito do conteúdo destes artefatos está disseminado do decorrer do relatório, esta atividade foi realizada com a revisão do mesmo.
 
 ### 2. PLANO DE MEDIÇÃO
 
@@ -600,7 +791,706 @@ Neste trabalho, a ISO/IEC 15939 será utilizada apenas como embasamento para a c
 	</tbody>
 </table>
 
-####  2. 3. Abstraction Sheet
+####  2. 3. Indicadores
+
+#####  2. 3. 1. LOC por método
+
+
+<table>
+	<tbody>
+		<tr>
+			<td>
+				<p>INDICADOR</p>
+			</td>
+			<td>
+				<p>LOC por método</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>RESPONSÁVEL PELA COLETA</p>
+			</td>
+			<td>
+				<p>Allan Jefrey</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>OBJETIVO</p>
+			</td>
+			<td>
+				<p>Verificar a quantidade de linhas por método a fim de evitar Alta coesão de código</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>DEFINIÇÃO</p>
+			</td>
+			<td> </td>
+		</tr>
+		<tr>
+			<td>
+				<p>FÓRMULA</p>
+			</td>
+			<td>
+				<p>--------------------------------------------------------</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ANÁLISE</p>
+			</td>
+			<td>
+				<p><strong>Bom: </strong>Entre 20 e 30</p>
+				<p><strong>Medidas:</strong> Manter as práticas de desenvolvimento a fim de evitar que a complexidade dos métodos cresça</p>
+				<br />
+				<p><strong>Regular: </strong>30 e 50</p>
+				<p><strong>Medidas: </strong>Direcionar atenção da equipe para atividades de refatoração de código</p>
+				<br />
+				<p><strong>Ruim:</strong> Número de linhas acima de 50</p>
+				<p><strong>Medidas: </strong>Alertar os membros da equipe quanto a este fator e direcionar esforços em atividades de refatoração.</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FREQUÊNCIA</p>
+			</td>
+			<td>
+				<p>Semanal</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ORIGEM</p>
+			</td>
+			<td>
+				<p>Repositorio Github</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+#####  2. 3. 2. Complexidade Ciclomática
+
+<table>
+	<tbody>
+		<tr>
+			<td>
+				<p>INDICADOR</p>
+			</td>
+			<td>
+				<p>Complexidade Ciclomática</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>RESPONSÁVEL PELA COLETA</p>
+			</td>
+			<td>
+				<p>Anna Thais</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>OBJETIVO</p>
+			</td>
+			<td>
+				<p>Obter valores para a complexidade de McCabe com o intuito de acompanhar a manutenibilidade do código</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>DEFINIÇÃO</p>
+			</td>
+			<td> </td>
+		</tr>
+		<tr>
+			<td>
+				<p>FÓRMULA</p>
+			</td>
+			<td>
+				<p>----------------------------------------------------</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ANÁLISE</p>
+			</td>
+			<td>
+				<p><strong>Bom: </strong>Abaixo de 20</p>
+				<p><strong>Medidas:</strong> Manter as práticas de desenvolvimento a fim de evitar que a complexidade dos métodos cresça</p>
+				<br />
+				<p><strong>Ruim: </strong>Maior ou igual a 20</p>
+				<p><strong>Medidas: </strong>Direcionar atenção da equipe para a complexidade do código e criar pendências e tarefas de refatoração.</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FREQUÊNCIA</p>
+			</td>
+			<td>
+				<p>Semanalmente</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ORIGEM</p>
+			</td>
+			<td>
+				<p>Repositorio Github</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+#####  2. 3. 3. CLOC
+
+O CLOC, auxilia na documentação do código, permitindo uma boa manutenibilidade do código entre os membros do desenvolvimento.
+
+Um código bem documentado permite com que se otimize tempo no momento de manutenção do código, pois oferece um entendimento do que se passa em determinado trecho de código.
+
+<table>
+	<tbody>
+		<tr>
+			<td>
+				<p>INDICADOR</p>
+			</td>
+			<td>
+				<p>CLOC</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>RESPONSÁVEL PELA COLETA</p>
+			</td>
+			<td>
+				<p>Hugo Neves</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>OBJETIVO</p>
+			</td>
+			<td>
+				<p>Calcular o CLOC afim de manter o codigo com boa documentação</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>DEFINIÇÃO</p>
+			</td>
+			<td>
+				<p><em>Obtida através da ferramenta </em></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FÓRMULA</p>
+			</td>
+			<td>
+				<p>--------------------------------------------------------</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ANÁLISE</p>
+			</td>
+			<td>
+				<p><strong>Ótimo: </strong>1 comentário entre 10 e 25 linhas de código.</p>
+				<p><strong>Medidas:</strong> Manter as boas práticas do time até o presente momento.</p>
+				<br />
+				<p><strong>Regular:</strong> 1 comentário entre 26 e 49 linhas de código.</p>
+				<p><strong>Medidas: </strong>Incentivar o time a realização de mais comentários no código a fim de manter essa boa prática.</p>
+				<br />
+				<p><strong>Ruim: </strong>1 comentário a cada 50 ou mais linhas de código</p>
+				<p><strong>Medidas: </strong>Focar o time na construção de código mais explicativos.</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FREQUÊNCIA</p>
+			</td>
+			<td>
+				<p>Semanal</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ORIGEM</p>
+			</td>
+			<td>
+				<p>Repositorio Github</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+#####  2. 3. 4. Nível de conhecimento
+
+O nível de conhecimento da equipe de desenvolvimento auxilia no entendimento de como pode-se acontecer as divisões de tarefas, permitindo uma melhor gerência e administração dos recursos humanos envolvidos no projeto.
+
+<table>
+	<tbody>
+		<tr>
+			<td>
+				<p>INDICADOR</p>
+			</td>
+			<td>
+				<p>Nível de conhecimento</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>RESPONSÁVEL PELA COLETA</p>
+			</td>
+			<td>
+				<p>Igor Gabriel</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>OBJETIVO</p>
+			</td>
+			<td>
+				<p>Medir a o nível de conhecimento da equipe</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>DEFINIÇÃO</p>
+			</td>
+			<td>
+				<p><em>Através do quadro de conhecimento da equipe de projeto</em></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FÓRMULA</p>
+			</td>
+			<td>
+				<p>---------------------------------------------</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ANÁLISE</p>
+			</td>
+			<td>
+				<p>--</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FREQUÊNCIA</p>
+			</td>
+			<td>
+				<p>Semanal</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ORIGEM</p>
+			</td>
+			<td>
+				<p>Quadro de conhecimento da equipe</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+#####  2. 3. 5. Variabilidade de pontos por historia
+
+<table>
+	<tbody>
+		<tr>
+			<td>
+				<p>INDICADOR</p>
+			</td>
+			<td>
+				<p>Variabilidade de pontos por historia</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>RESPONSÁVEL PELA COLETA</p>
+			</td>
+			<td>
+				<p>Hugo Neves</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>OBJETIVO</p>
+			</td>
+			<td>
+				<p>Identificar o quanto as pontuações estão variando</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>DEFINIÇÃO</p>
+			</td>
+			<td>
+				<p><em>Através do ZenHub</em></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FÓRMULA</p>
+			</td>
+			<td>
+				<p>Série de Fibonacci</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ANÁLISE</p>
+			</td>
+			<td>
+				<p><strong>Estável: </strong>1 posição da série de fibonacci</p>
+				<p><strong>Medidas: </strong>Observar a distribuição de pontos inicial, e a cada replanejamento.</p>
+				<br />
+				<p><strong>Regular: </strong>2 posições</p>
+				<p><strong>Medidas: </strong>Observar a distribuição de pontos inicial, e a cada replanejamento.</p>
+				<br />
+				<p><strong>Crítico: </strong>maior que duas posições da série de fibonacci</p>
+				<p><strong>Medidas: </strong>Identificar problemas na forma como a distribuição de pontos está sendo feita dentro do contexto da equipe e se necessário mudar as práticas organizacionais, ou observar o quanto de conhecimento a equipe tem quanto a tecnologia que está sendo usada.</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FREQUÊNCIA</p>
+			</td>
+			<td>
+				<p>Semanal</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ORIGEM</p>
+			</td>
+			<td>
+				<p>ZenHub do repositório</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+#####  2. 3. 6. _Burndown_ da _Sprint_
+
+O gráfico <i>burndown</i> é utilizado para medir  o progresso das tarefas realizadas por uma equipe(Talby,2009). Nele se apresenta uma diferença entre o número de pontos planejados e o número de pontos entregues na sprint. Essa métrica indica se a equipe de projeto está concluindo as tarefas mais rápido ou mais lentamente que o esperado.
+
+Se a diferença entre o número de pontos estimados e o realizado for grande, isso pode significar que houve um erro de estimativa e tal desvio deve ser monitorado ao longo do projeto. O gráfico <i>burndown</i> permite que as equipes possam monitorar seu progresso e visualizar tendências (GUSTAFSSON, 2011) permitindo saber quanto ainda falta ser desenvolvido para concluir a meta da iteração (SCHWABER e SUTHERLAND, 2013).
+
+<table>
+	<tbody>
+		<tr>
+			<td>
+				<p>INDICADOR</p>
+			</td>
+			<td>
+				<p>Burndown da Sprint</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>RESPONSÁVEL PELA COLETA</p>
+			</td>
+			<td>
+				<p>Josué Nascimento</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>OBJETIVO</p>
+			</td>
+			<td>
+				<p>Identificar se a equipe está realizando entregas dentro do período planejado da sprint</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>DEFINIÇÃO</p>
+			</td>
+			<td>
+				<p>Ferramenta ZenHub</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FÓRMULA</p>
+			</td>
+			<td>
+				<p>---</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ANÁLISE</p>
+			</td>
+			<td>
+				<p>---</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FREQUÊNCIA</p>
+			</td>
+			<td>
+				<p>Semanal</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ORIGEM</p>
+			</td>
+			<td>
+				<p>ZenHub do repositório</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+#####  2. 3. 7. Cobertura de testes automatizados
+
+A atividade de teste de software é uma atividade dinâmica e tem como objetivo demonstrar que o software funcionou conforme previsto (DELAMARO, MALDONADO e JINO, 2007), teste automatizados são pedaços de código que executam funcionalidades do sistema simulando verificações automáticas a fim de encontrar erros . A cobertura de testes automatizados é uma métrica que busca comparar o quanto de testes automatizados foram realizados em relação ao número total de casos de testes  (SWAMINATHAN e JAIN, 2012; TALBY e DUBINSKY 2009; DUBINSKY et al. 2005). Esta métrica é útil quando se deseja aumentar o percentual de cobertura de testes automatizados no sistema (GUSTAFSSON, 2011).
+
+<table>
+	<tbody>
+		<tr>
+			<td>
+				<p>INDICADOR</p>
+			</td>
+			<td>
+				<p>Cobertura de testes automatizados</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>RESPONSÁVEL PELA COLETA</p>
+			</td>
+			<td>
+				<p>Roger Lenke</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>OBJETIVO</p>
+			</td>
+			<td>
+				<p>Garantir a qualidade do código produzido</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>DEFINIÇÃO</p>
+			</td>
+			<td>
+				<p><em>Jest e Coveralls</em></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FÓRMULA</p>
+			</td>
+			<td>
+				<p>--------------------------------------------------------</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ANÁLISE</p>
+			</td>
+			<td>
+				<p><strong>Ótimo:</strong> Porcentagem de cobertura igual ou superior à 90%</p>
+				<p><strong>Medidas: </strong>Manter nível de cobertura de código</p>
+				<br />
+				<p><strong>Bom: </strong>Porcentagem de cobertura entre 80% e 89%</p>
+				<p><strong>Medidas: </strong>Manter nível de cobertura de código, e se possível aumentar o nível para que este alcance o nível acima</p>
+				<br />
+				<p><strong>Médio:</strong> Porcentagem de cobertura entre 50% e 79%</p>
+				<p><strong>Medidas: </strong>Direcionar esforços da equipe a fim de aumentar o nível de cobertura atual para o nível acima</p>
+				<br />
+				<p><strong>Ruim:</strong>  Porcentagem de cobertura inferior a 50%</p>
+				<p><strong>Medidas: </strong>Priorizar cobertura de testes como um fator crítico na equipe, e focar todos os esforços possíveis a fim de aumentar o nível de cobertura</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FREQUÊNCIA</p>
+			</td>
+			<td>
+				<p>Semanal</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ORIGEM</p>
+			</td>
+			<td>
+				<p>Zenhub do repositório</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+#####  2. 3. 8. Tempo de ciclo para concluir uma tarefa
+
+Os tempo de ciclo de tempo desde que uma tarefa inicia até sua conclusão. Esta métrica revela a capacidade do processo de desenvolvimento ajudando a prever a quantidade de trabalho em andamento que será entregue (SKARIN, 2009).
+
+<table>
+	<tbody>
+		<tr>
+			<td>
+				<p>INDICADOR</p>
+			</td>
+			<td>
+				<p>Tempo de ciclo para concluir uma tarefa</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>RESPONSÁVEL PELA COLETA</p>
+			</td>
+			<td>
+				<p>Allan Jefrey</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>OBJETIVO</p>
+			</td>
+			<td>
+				<p>Identificar o ritmo de trabalho ao qual os membros da equipe empregam em uma tarefa</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>DEFINIÇÃO</p>
+			</td>
+			<td>
+				<p><em>-----------------------------------------------------</em></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FÓRMULA</p>
+			</td>
+			<td>
+				<p>C_time = T_EXERC* N</p>
+				<p>c_TIME = cycle time da tarefa</p>
+				<p>T_EXERC = Tempo que a tarefa permaneceu em execução</p>
+				<p>N = numero de sprints</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ANÁLISE</p>
+			</td>
+			<td>
+				<p><strong>Boa: </strong> quando a tarefa é realizada em uma sprint , tornando o c_time dependente apenas do valor do tempo de execução</p>
+				<p><strong>Ruim:  </strong>Quando a tarefa dura mais de uma sprint,</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FREQUÊNCIA</p>
+			</td>
+			<td>
+				<p>Semanal</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ORIGEM</p>
+			</td>
+			<td>
+				<p>Zenhub do repositório</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+#####  2. 3. 9. Funcionalidades testadas e entregues
+
+RTF representa quantas funcionalidades com qualidade (testadas) são fornecidas ao cliente em cada iteração (MISHRA, 2012). 
+
+
+<table>
+	<tbody>
+		<tr>
+			<td>
+				<p>INDICADOR</p>
+			</td>
+			<td>
+				<p>Funcionalidades Testadas e entregues</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>RESPONSÁVEL PELA COLETA</p>
+			</td>
+			<td>
+				<p>Anna Thais</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>OBJETIVO</p>
+			</td>
+			<td>
+				<p>Avaliar a qualidade de Produto de software produzido</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>DEFINIÇÃO</p>
+			</td>
+			<td>
+				<p><em>------------------------------------------------------</em></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FÓRMULA</p>
+			</td>
+			<td>
+				<p>TF =  NFC / NFT * 100</p>
+				<br />
+				<p>TF = porcentagem de funcionalidades testadas e entregues na sprint</p>
+				<p>NFC = Numero de funcionalidades entregues na sprint</p>
+				<p>NFT = Numero de funcionalidades que foram realizados testes de aceitação na sprint</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ANÁLISE</p>
+			</td>
+			<td>
+				<p><strong>Boa : </strong>TF acima de 90 %, manter frequência de execução de testes</p>
+				<br />
+				<p><strong>Media:</strong> TF entre 50% e 89 %, Direcionar as atenções para a quantidade de funcionalidades testadas afim de subir a cobertura de testes</p>
+				<p><strong>Ruim: </strong>TF abaixo do 50% Direcionar as atenções para a quantidade de funcionalidades testadas afim de subir a cobertura de testes</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>FREQUÊNCIA</p>
+			</td>
+			<td>
+				<p>Semanal</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>ORIGEM</p>
+			</td>
+			<td>
+				<p>ZenHub do repositório</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
 
 ####  2. 4. Abstraction Sheet
 
@@ -788,3 +1678,52 @@ Neste trabalho, a ISO/IEC 15939 será utilizada apenas como embasamento para a c
 
 - Quão corretas estão as estimativas levantadas?
   - Tem como objetivo verificar se as estimativas feitas pela equipe de gerenciamento são condizentes com o desempenho da equipe de desenvolvimento.
+
+### 2. 6. CRONOGRAMA
+
+O cronograma abaixo representa os prazos das atividades necessárias para a realização e documentação do processo de medição, de acordo com as datas que abrangem toda a release 2, dividida em sprints, do projeto do Grupo 3 da disciplina de Gestão de Projetos e Portfólios de Software. Assim como a definição dos responsáveis por cada atividade. Certos papéis e prazos de entrega definidos para as atividades podem estar sujeitos a alterações durante a execução, devido a fatores externos como mudanças organizacionais e surgimento de impedimentos no projeto.
+
+[IMAGEM]
+
+## 4. REFERÊNCIAS BIBLIOGRÁFICAS
+> BASILI, V. R.; WEISS, D. M. A Methodology for Collecting Valid Software Engineering Data. IEEE Transactions on Software Engineering, Los Alamitos, v. SE-10, November 1984
+
+> BASS, L. et al. Constructing Superior Software. Software Quality Institute Series. Macmillan Technical Publishing, 1999.
+
+> FENTON, Norman; BIEMAN, James. Software Metrics: A Rigorous and Practical Approach. Terceira Edição. CRC Press. 1 de outubro de 2014. 617 páginas.
+
+> FLORAC, W.A.; CARLETON, A. D. Measuring the Software Process. Addison-Wesley, 1999.
+
+> GOLD, B., “Technology Productivity and Economic Analysis”, Case Werstern Reserve University, Ohio, 1973.
+
+>ISO/IEC. ISO/IEC 15939:2007 - Software Engineering – Software Measurement Process. International Organization for Standardization and the International Electrotechnical Commission. Geneva. 2007.
+
+> MCGARRY, J. ET AL. Pratical Software Measurement: Objetive Information for Decision Makers. AssionWesley, 2002.
+
+> ROCHA, A. R. C. D; SOUZA, G. D. S.; BARCELLOS, M. O. Medição de Software e Controle Estatístico de Processos. MCT. 2012.
+
+> SOFTEX, MPS.BR – Melhoria de Processo do Software Brasileiro. Guia de Implementação  -Parte 2, 2011.
+
+> TOMAYKO, James. HAZZAN, Orit. Human Aspects of Software Engineering.2004.
+
+> HEITLAGER, Ilja. KUIPERS, Tobias. VISSER, Joost. A Practical Model for Measuring Maintainability
+
+> RAMOS, C. Plano de Ensino. 2017.
+
+> BASILI, V. R. Goal Question Metric Paradigm. Encyclopedia of Software Engineering. 1994.
+
+> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+
+> FNDE. Programa Nacional de Alimentação Escolar. Disponível em: http://www.fnde.gov.br/programas/pnae.
+
+> TCU. Tribunal de Contas da União. Disponível em: http://portal.tcu.gov.br/tcu/paginas/planejamento/2021/index.html
+
+> SCHWABER, K.; SUTHERLAND, J. O guia Scrum. Scrum.org, 2013.
+
+> MISHRA, D.; BALCIOGLU, E.; MISHRA, A. Measuring Project and Quality aspects in Agile Software Development. TTEM-Technics Technologies Education Management, v. 7, n. 1, 2012.
+
+> GUSTAFSSON, J. Model of Agile Software Measurement: A Case Study. 2011. Dissertação. University of Gothenburg, 2011.
+
+> KNIBERG, H.; SKARIN, M. Kanban e Scrum - obtendo o melhor de ambos. InfoQ Brasil, 2009.
+
+> SOLINGEN, R. V.; BERGHOUT, E. The Goal/Question/Metric Method: a practical guide for quality improvement of software development.
