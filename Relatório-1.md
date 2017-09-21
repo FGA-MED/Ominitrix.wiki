@@ -68,6 +68,61 @@
 
     * [1. 5. 2. 3. Revisar questões](#1-5-2-3-revisar-quest%C3%B5es)
 
+    * [1. 5. 2. 4. Revisar ou produzir um modelo de processo de software](#1-5-2-4-revisar-ou-produzir-um-modelo-de-processo-de-software)
+
+    * [1. 5. 2. 5. Definir métricas](#1-5-2-5-definir-m%C3%A9tricas)
+
+    * [1. 5. 2. 6. Produzir plano GQM](#1-5-2-6-produzir-plano-gqm)
+
+    * [1. 5. 2. 7. Produzir Plano de Análise](#1-5-2-7-produzir-plano-de-an%C3%A1lise)
+
+    * [1. 5. 2. 8. Produzir Plano de Medição](#1-5-2-8-produzir-plano-de-medi%C3%A7%C3%A3o)
+
+    * [1. 5. 2. 9. Revisar planos](#1-5-2-9--revisar-planos)
+
+[2. Plano de Medição](#2-plano-de-medi%C3%87%C3%83o)
+
+* [2. 1. Objetivos de Medição](#2-1-objetivos-de-medi%C3%A7%C3%A3o)  
+
+* [2. 2. Métricas](#2-2-m%C3%A9tricas)  
+
+  * [2. 2. 1. LOC por método](#2-2-1-loc-por-m%C3%A9todo)  
+
+  * [2. 2. 2. Complexidade ciclomática](#2-2-2-complexidade-ciclom%C3%A1tica)  
+
+  * [2. 2. 3. CLOC (Commented Lines Of Code)](#2-2-3-cloc-commented-lines-of-code)  
+
+  * [2. 2. 4. Nível de conhecimento](#2-2-4-n%C3%ADvel-de-conhecimento)  
+
+  * [2. 2. 5. Variabilidade de pontos de história](#2-2-5-variabilidade-de-pontos-de-hist%C3%B3ria)  
+
+  * [2. 2. 6. Burndown da Sprint](#2-2-6-burndown-da-sprint)  
+
+  * [2. 2. 7. Cobertura de testes automatizados](#2-2-7-cobertura-de-testes-automatizados)  
+
+  * [2. 2. 8. Tempo de ciclo para concluir uma tarefa](#2-2-8-tempo-de-ciclo-para-concluir-uma-tarefa)  
+
+  * [2. 2. 9. Funcionalidades Testadas e Entregues](#2-2-9-funcionalidades-testadas-e-entregues)  
+
+* [2. 3. Indicadores](#2-3-indicadores)  
+
+  * [2. 3. 1. LOC por método](#2-3-1-loc-por-m%C3%A9todo)  
+
+  * [2. 3. 2. Complexidade ciclomática](#2-3-2-complexidade-ciclom%C3%A1tica)  
+
+  * [2. 3. 3. CLOC (Commented Lines Of Code)](#2-3-3-cloc-commented-lines-of-code)  
+
+  * [2. 3. 4. Nível de conhecimento](#2-3-4-n%C3%ADvel-de-conhecimento)  
+
+  * [2. 3. 5. Variabilidade de pontos de história](#2-3-5-variabilidade-de-pontos-de-hist%C3%B3ria)  
+
+  * [2. 3. 6. Burndown da Sprint](#2-3-6-burndown-da-sprint)  
+
+  * [2. 3. 7. Cobertura de testes automatizados](#2-3-7-cobertura-de-testes-automatizados)  
+
+  * [2. 3. 8. Tempo de ciclo para concluir uma tarefa](#2-3-8-tempo-de-ciclo-para-concluir-uma-tarefa)  
+
+  * [2. 3. 9. Funcionalidades Testadas e Entregues](#2-3-9-funcionalidades-testadas-e-entregues)  
 
 -----
 
@@ -419,7 +474,7 @@ Como muito do conteúdo destes artefatos está disseminado do decorrer do relat�
 | **No contexto da** | das disciplina de GPP/MDS   |
 
  
-### 2. 4. Métricas
+### 2. 2. Métricas
 
 #### 2. 2. 1. _LOC_ por método
 
@@ -959,7 +1014,7 @@ Como muito do conteúdo destes artefatos está disseminado do decorrer do relat�
 	</tbody>
 </table>
 
-#####  2. 3. 2. Complexidade Ciclomática
+#####  2. 3. 2. Complexidade ciclomática
 
 <table>
 	<tbody>
@@ -1032,7 +1087,7 @@ Como muito do conteúdo destes artefatos está disseminado do decorrer do relat�
 	</tbody>
 </table>
 
-#####  2. 3. 3. CLOC
+#####  2. 3. 3. CLOC (Commented Lines Of Code)
 
 <p align = "justify">O CLOC, auxilia na documentação do código, permitindo uma boa manutenibilidade do código entre os membros do desenvolvimento.
 
@@ -1187,7 +1242,7 @@ Como muito do conteúdo destes artefatos está disseminado do decorrer do relat�
 	</tbody>
 </table>
 
-####  2. 3. 5. Variabilidade de pontos por historia
+####  2. 3. 5. Variabilidade de pontos de história
 
 <table>
 	<tbody>
@@ -1500,7 +1555,7 @@ Como muito do conteúdo destes artefatos está disseminado do decorrer do relat�
 	</tbody>
 </table>
 
-####  2. 3. 9. Funcionalidades testadas e entregues
+####  2. 3. 9. Funcionalidades Testadas e Entregues
 
 <p align = "justify">RTF representa quantas funcionalidades com qualidade (testadas) são fornecidas ao cliente em cada iteração <a href="#4-refer%C3%8Ancias-bibliogr%C3%81ficas">(MISHRA, 2012)</a>. 
 
